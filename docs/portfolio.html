@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Al-Amin Balogun · Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+/* ============================================================
+   AL-AMIN BALOGUN - PORTFOLIO PDF
+   Source for assets/docs/portfolio.pdf. Four A4 pages.
+   Re-export: see ASSETS-TODO.md.
+   Every screenshot here is a real capture of a deployed site.
+   ============================================================ */
+:root{
+  --bg:#030303; --card:#0B0F14; --primary:#12D8FF; --secondary:#0B6CFF;
+  --white:#fff; --gray:#A7A7A7; --border:rgba(255,255,255,.10);
+  --font-head:"Space Grotesk",system-ui,sans-serif;
+  --font-body:"Inter",system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+body{font-family:var(--font-body);background:#1a1a1a;display:flex;flex-direction:column;align-items:center;gap:8mm;padding:24px;}
+
+.sheet{
+  width:210mm;height:297mm;background:var(--bg);color:var(--white);
+  position:relative;overflow:hidden;padding:16mm 15mm 14mm;display:flex;flex-direction:column;
+}
+.sheet::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(ellipse 70% 40% at 88% -6%, rgba(11,108,255,.30), transparent 62%),
+    radial-gradient(ellipse 60% 34% at 4% 104%, rgba(18,216,255,.14), transparent 66%);
+}
+.sheet > *{position:relative;}
+.grid-bg{
+  position:absolute;inset:0;pointer-events:none;opacity:.5;
+  background-image:linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);
+  background-size:14mm 14mm;
+  -webkit-mask-image:radial-gradient(ellipse 80% 70% at 50% 40%,#000 30%,transparent 100%);
+          mask-image:radial-gradient(ellipse 80% 70% at 50% 40%,#000 30%,transparent 100%);
+}
+
+.eyebrow{font-family:var(--font-head);font-size:8pt;font-weight:600;letter-spacing:.22em;
+         text-transform:uppercase;color:var(--primary);margin-bottom:3mm;}
+h1{font-family:var(--font-head);font-size:34pt;font-weight:700;line-height:1.06;letter-spacing:-.02em;}
+h2{font-family:var(--font-head);font-size:17pt;font-weight:700;line-height:1.15;margin-bottom:5mm;}
+.grad{background:linear-gradient(100deg,var(--primary),var(--secondary));
+      -webkit-background-clip:text;background-clip:text;color:transparent;}
+p{font-size:9.5pt;line-height:1.6;color:var(--gray);}
+
+/* ---- Cover ---- */
+.cover{justify-content:center;}
+.cover .mark{width:34mm;margin-bottom:12mm;}
+.cover h1{margin-bottom:6mm;}
+.cover .lede{font-size:11pt;line-height:1.6;color:var(--gray);max-width:135mm;}
+.cover .rule{height:1px;background:linear-gradient(90deg,var(--primary),transparent);margin:10mm 0 7mm;}
+.cover .meta{display:grid;grid-template-columns:repeat(2,1fr);gap:4mm 8mm;max-width:150mm;}
+.cover .meta div{font-size:9pt;color:var(--gray);}
+.cover .meta b{display:block;font-family:var(--font-head);font-size:7.5pt;font-weight:600;
+               letter-spacing:.16em;text-transform:uppercase;color:var(--primary);margin-bottom:1.4mm;}
+.cover .foot{position:absolute;left:15mm;right:15mm;bottom:14mm;display:flex;justify-content:space-between;
+             font-size:8pt;color:#5f6b78;font-family:var(--font-head);letter-spacing:.1em;text-transform:uppercase;}
+
+/* ---- Project blocks ---- */
+.proj{border:1px solid var(--border);border-radius:4mm;overflow:hidden;background:var(--card);margin-bottom:6mm;}
+.proj:last-child{margin-bottom:0;}
+/* Fixed height, cropped from the top. The captures are 1200x825; at full
+   width that is ~124mm each, and two of them plus their copy overflows an A4
+   page - which silently CLIPS, because .sheet is a fixed height with
+   overflow:hidden. Cropping to the top band also happens to show the part of
+   each site that carries the design. */
+.proj img{width:100%;height:52mm;object-fit:cover;object-position:top center;
+          display:block;border-bottom:1px solid var(--border);}
+.duo .proj img{height:38mm;}
+.proj__body{padding:5mm 6mm 6mm;}
+.proj__top{display:flex;justify-content:space-between;align-items:flex-start;gap:5mm;margin-bottom:2.5mm;}
+.proj__top h3{font-family:var(--font-head);font-size:13pt;font-weight:600;}
+.proj__cat{font-size:8.5pt;color:var(--primary);margin-top:.8mm;}
+.badge{flex:none;font-family:var(--font-head);font-size:7pt;font-weight:600;letter-spacing:.14em;
+       text-transform:uppercase;border-radius:99mm;padding:1.5mm 3.4mm;white-space:nowrap;}
+.badge--live{color:#6ee7a8;border:1px solid rgba(110,231,168,.42);}
+.badge--demo{color:#9db8ff;border:1px solid rgba(157,184,255,.42);}
+.badge--wip{color:#ffce6a;border:1px solid rgba(255,206,106,.42);}
+.proj p{font-size:9pt;}
+.tags{display:flex;flex-wrap:wrap;gap:2mm;margin-top:3.5mm;}
+.tag{font-size:7.5pt;color:var(--gray);border:1px solid var(--border);border-radius:99mm;padding:1.2mm 3mm;}
+.url{font-size:8.5pt;color:var(--primary);margin-top:2.5mm;font-family:ui-monospace,Consolas,monospace;}
+
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:5mm;}
+.duo .proj{margin-bottom:0;}
+.duo .proj__body{padding:4mm 4.5mm 5mm;}
+.duo .proj__top h3{font-size:11pt;}
+.duo p{font-size:8.2pt;line-height:1.5;}
+.duo .tag{font-size:7pt;}
+
+/* ---- Services / process ---- */
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:4mm;}
+.card{border:1px solid var(--border);border-radius:3.5mm;background:var(--card);padding:5mm;}
+.card h3{font-family:var(--font-head);font-size:10.5pt;font-weight:600;margin-bottom:2mm;}
+.card p{font-size:8.5pt;line-height:1.5;}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:3.5mm;}
+.step{border:1px solid var(--border);border-radius:3mm;background:var(--card);padding:4mm;}
+.step b{display:block;font-family:var(--font-head);font-size:14pt;font-weight:700;color:var(--primary);
+        line-height:1;margin-bottom:2mm;}
+.step span{display:block;font-family:var(--font-head);font-size:8.5pt;font-weight:600;margin-bottom:1.4mm;}
+.step p{font-size:7.6pt;line-height:1.45;}
+
+/* ---- Client quote ---- */
+.quote{border:1px solid var(--border);border-radius:4mm;background:var(--card);
+       padding:6mm 7mm;margin-top:auto;margin-bottom:6mm;}
+.quote blockquote{font-size:11pt;line-height:1.55;color:var(--white);font-style:italic;}
+.quote__by{display:flex;align-items:center;gap:3.5mm;margin-top:5mm;}
+.quote__by .av{width:11mm;height:11mm;border-radius:50%;display:grid;place-items:center;flex:none;
+               font-family:var(--font-head);font-size:9pt;font-weight:700;color:#03121a;
+               background:linear-gradient(135deg,var(--primary),var(--secondary));}
+.quote__by b{display:block;font-family:var(--font-head);font-size:10pt;font-weight:600;color:var(--white);}
+.quote__by span{font-size:8.5pt;color:var(--gray);}
+
+/* ---- Contact ---- */
+.cta{border:1px solid rgba(18,216,255,.32);border-radius:4mm;padding:8mm;
+     background:linear-gradient(140deg,rgba(18,216,255,.10),rgba(11,108,255,.05));}
+.cta h2{margin-bottom:3mm;}
+.cta .lines{display:grid;grid-template-columns:repeat(2,1fr);gap:3.5mm 8mm;margin-top:5mm;}
+.cta .lines div{font-size:9.5pt;color:var(--white);}
+.cta .lines b{display:block;font-family:var(--font-head);font-size:7.5pt;font-weight:600;
+              letter-spacing:.16em;text-transform:uppercase;color:var(--primary);margin-bottom:1.2mm;}
+.pagenum{position:absolute;right:15mm;bottom:9mm;font-family:var(--font-head);font-size:7.5pt;
+         letter-spacing:.14em;color:#5f6b78;}
+.sectionhead{margin-bottom:6mm;}
+
+@page{size:A4;margin:0;}
+@media print{
+  body{background:#fff;padding:0;gap:0;display:block;}
+  .sheet{page-break-after:always;}
+  .sheet:last-child{page-break-after:auto;}
+}
+</style>
+</head>
+<body>
+
+<!-- ==================== 1. COVER ==================== -->
+<section class="sheet cover">
+  <div class="grid-bg"></div>
+  <img class="mark" src="../assets/logo/alchivon-logo.png" alt="ALCHIVON" />
+  <p class="eyebrow">Portfolio &middot; 2026</p>
+  <h1>Al-Amin<br />Balogun<span class="grad">.</span></h1>
+  <div class="rule"></div>
+  <p class="lede">
+    Co-Founder, Co-CEO &amp; CTO of ALCHIVON. Certified full-stack web and app developer and graphic
+    designer. I build websites, web apps, and mobile apps for Google Play and the App
+    Store, from a blank page to a running system, without handing it off.
+  </p>
+  <div class="rule" style="background:linear-gradient(90deg,rgba(255,255,255,.14),transparent);margin:9mm 0 6mm"></div>
+  <div class="meta">
+    <div><b>Email</b>baloalamin27@gmail.com</div>
+    <div><b>Phone &middot; WhatsApp</b>0808 604 8944 &middot; 0903 303 5869</div>
+    <div><b>Portfolio</b>portfolio-alamin.alchivon.com</div>
+    <div><b>Based in</b>Ogun State, Nigeria &middot; working worldwide</div>
+  </div>
+  <div class="foot"><span>Selected work</span><span>alchivon.com</span></div>
+</section>
+
+<!-- ==================== 2. CLIENT WORK ==================== -->
+<section class="sheet">
+  <div class="grid-bg"></div>
+  <div class="sectionhead">
+    <p class="eyebrow">Selected Work</p>
+    <h2>Shipped, live, and <span class="grad">still running</span>.</h2>
+  </div>
+
+  <div class="proj">
+    <img src="../assets/img/projects/blvckmrkt.jpg" alt="The BLVCKMRKT storefront" />
+    <div class="proj__body">
+      <div class="proj__top">
+        <div>
+          <h3>BLVCKMRKT</h3>
+          <p class="proj__cat">E-Commerce Platform &middot; Client Work &middot; Lead Developer</p>
+        </div>
+        <span class="badge badge--live">Live</span>
+      </div>
+      <p>
+        A complete fashion e-commerce platform built from scratch: secure authentication and
+        user management, a responsive storefront, an admin dashboard, RESTful APIs and an
+        integrated payment system. Built solo, end to end, and optimised for speed on the
+        connections its customers actually use.
+      </p>
+      <p class="url">blvckmrktng.com</p>
+      <div class="tags"><span class="tag">React</span><span class="tag">Tailwind CSS</span><span class="tag">Go (Golang)</span><span class="tag">MySQL</span><span class="tag">REST APIs</span></div>
+    </div>
+  </div>
+
+  <div class="proj">
+    <img src="../assets/img/projects/alchivon.jpg" alt="The ALCHIVON company website" />
+    <div class="proj__body">
+      <div class="proj__top">
+        <div>
+          <h3>ALCHIVON</h3>
+          <p class="proj__cat">Company Website &middot; Co-Founder &amp; CTO</p>
+        </div>
+        <span class="badge badge--live">Live</span>
+      </div>
+      <p>
+        The full company site for the technology business I co-founded: services, work,
+        process, pricing, team and contact. A custom design system and 3D scenes, hand-built
+        with no framework underneath it.
+      </p>
+      <p class="url">alchivon.com</p>
+      <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Three.js</span></div>
+    </div>
+  </div>
+
+  <div class="pagenum">02</div>
+</section>
+
+<!-- ==================== 3. DEMO BUILDS ==================== -->
+<section class="sheet">
+  <div class="grid-bg"></div>
+  <div class="sectionhead">
+    <p class="eyebrow">Demo Builds</p>
+    <h2>Deployed concepts that show <span class="grad">range</span>.</h2>
+    <p style="margin-top:-2mm">
+      Not commissions. Builds made to prove what a given industry needs online.
+      All three are live and clickable right now.
+    </p>
+  </div>
+
+  <div class="proj">
+    <img src="../assets/img/projects/aurora.jpg" alt="The Aurora Bistro demo" />
+    <div class="proj__body">
+      <div class="proj__top">
+        <div>
+          <h3>Aurora Bistro</h3>
+          <p class="proj__cat">Restaurant &middot; Fine Dining</p>
+        </div>
+        <span class="badge badge--demo">Live Demo</span>
+      </div>
+      <p>
+        Built around the three things a restaurant actually needs online: the menu, the
+        atmosphere, and a reservation that takes three taps.
+      </p>
+      <p class="url">demo-aurora.alchivon.com</p>
+      <div class="tags"><span class="tag">Next.js</span><span class="tag">React</span><span class="tag">Tailwind CSS</span></div>
+    </div>
+  </div>
+
+  <div class="duo">
+    <div class="proj">
+      <img src="../assets/img/projects/summit.jpg" alt="The Elevate Summit demo" />
+      <div class="proj__body">
+        <div class="proj__top">
+          <div>
+            <h3>Elevate Summit</h3>
+            <p class="proj__cat">Event &middot; Conference</p>
+          </div>
+        </div>
+        <p>
+          A live countdown, speakers, schedule and a ticket flow, hand-built with
+          no framework and fast on a weak connection.
+        </p>
+        <p class="url">demo-summit.alchivon.com</p>
+        <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+      </div>
+    </div>
+
+    <div class="proj">
+      <img src="../assets/img/projects/primeestate.jpg" alt="The Prime Estates demo" />
+      <div class="proj__body">
+        <div class="proj__top">
+          <div>
+            <h3>Prime Estates</h3>
+            <p class="proj__cat">Real Estate &middot; Property</p>
+          </div>
+        </div>
+        <p>
+          Multi-filter property search across type, price and beds, agent profiles,
+          and a booking request that lands as a real enquiry.
+        </p>
+        <p class="url">demo-primeestate.alchivon.com</p>
+        <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="pagenum">03</div>
+</section>
+
+<!-- ==================== 4. SERVICES, PROCESS, CONTACT ==================== -->
+<section class="sheet">
+  <div class="grid-bg"></div>
+  <div class="sectionhead">
+    <p class="eyebrow">What I Do</p>
+    <h2>How I can help <span class="grad">your business</span>.</h2>
+  </div>
+
+  <div class="cards" style="margin-bottom:8mm">
+    <div class="card"><h3>Website Design &amp; Build</h3><p>Modern, responsive sites built to convert, not just to look good in a screenshot.</p></div>
+    <div class="card"><h3>Mobile &amp; Web Apps</h3><p>Mobile apps for Google Play and the App Store, plus dashboards, admin panels and the APIs behind them.</p></div>
+    <div class="card"><h3>E-Commerce</h3><p>Stores with payments, inventory and a checkout that doesn't lose people halfway.</p></div>
+    <div class="card"><h3>UI/UX &amp; Brand Design</h3><p>Interfaces people grasp instantly, and the visual identity that carries across them.</p></div>
+  </div>
+
+  <p class="eyebrow">How I Work</p>
+  <div class="steps" style="margin-bottom:4mm">
+    <div class="step"><b>01</b><span>Discovery</span><p>What you're building, who it's for, and what success looks like.</p></div>
+    <div class="step"><b>02</b><span>Design</span><p>Structure and interface, agreed before a line of code is written.</p></div>
+    <div class="step"><b>03</b><span>Build</span><p>Clean, scalable code, with progress you can see as it happens.</p></div>
+    <div class="step"><b>04</b><span>Launch</span><p>Deployed, tested, and 30 days of support after it goes live.</p></div>
+  </div>
+
+  <!-- Tommiwa's own words, lightly corrected for spelling with his permission.
+       See the note in index.html for the verbatim original. -->
+  <div class="quote">
+    <p class="eyebrow" style="margin-bottom:3mm">What A Client Said</p>
+    <blockquote>
+      &ldquo;Al-Amin is a very skilled and diligent web and app developer, a hardworking
+      guy with a great personality. If I have more work, or a friend needs a service that
+      he offers, I will definitely be introducing him.&rdquo;
+    </blockquote>
+    <div class="quote__by">
+      <span class="av">TS</span>
+      <span><b>Tommiwa Shittu</b>CEO &amp; Founder, BLVCKMRKT</span>
+    </div>
+  </div>
+
+  <div class="cta">
+    <p class="eyebrow" style="margin-bottom:2mm">Let's Talk</p>
+    <h2 style="margin-bottom:2mm">Tell me what you're building.</h2>
+    <p>You'll get a fixed quote with a clear breakdown and a timeline I hold to, with no hourly surprises halfway through.</p>
+    <div class="lines">
+      <div><b>Email</b>baloalamin27@gmail.com</div>
+      <div><b>WhatsApp</b>0903 303 5869</div>
+      <div><b>Call</b>0808 604 8944</div>
+      <div><b>Portfolio</b>portfolio-alamin.alchivon.com</div>
+    </div>
+  </div>
+
+  <div class="pagenum">04</div>
+</section>
+
+</body>
+</html>

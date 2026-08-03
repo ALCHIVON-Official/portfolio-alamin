@@ -1,0 +1,1709 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <script>document.documentElement.className = document.documentElement.className.replace("no-js", "js");</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Al-Amin Balogun · Co-Founder &amp; CTO of ALCHIVON · Web &amp; Mobile App Developer</title>
+  <meta name="description" content="I'm Al-Amin Balogun, Co-Founder, Co-CEO and CTO of ALCHIVON. Certified full-stack developer and graphic designer. I build websites, web apps, and mobile apps you can download from Google Play and the App Store." />
+  <meta name="author" content="Al-Amin Balogun" />
+  <link rel="canonical" href="https://portfolio-alamin.alchivon.com/" />
+
+  <meta property="og:title" content="Al-Amin Balogun &middot; Co-Founder &amp; CTO of ALCHIVON" />
+  <meta property="og:description" content="Certified developer and graphic designer. I build websites, web apps, and mobile apps for Google Play and the App Store." />
+  <meta property="og:type" content="profile" />
+  <meta property="og:url" content="https://portfolio-alamin.alchivon.com/" />
+  <meta property="og:image" content="https://portfolio-alamin.alchivon.com/assets/img/al-amin-hero.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#030303" />
+
+  <!-- Fonts: Space Grotesk (headings) + Inter (body) - same as the ALCHIVON site -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="icon" type="image/png" href="assets/logo/alchivon-logo.png" />
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- Three.js via CDN (ES module import map) -->
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.161.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.161.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Black screen the hero rises out of. Removed on load; never blocks content
+       for more than a beat, and is skipped entirely without JS. -->
+  <div class="boot" id="boot" aria-hidden="true"><div class="boot__mark"></div></div>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ================= NAVIGATION ================= -->
+  <header class="nav" id="nav">
+    <div class="nav__inner container">
+      <a class="nav__logo" href="#home" aria-label="Al-Amin, home">
+        <img src="assets/logo/alchivon-logo.png" alt="ALCHIVON" />
+      </a>
+
+      <nav class="nav__links" id="navLinks" aria-label="Primary">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#services">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#journey">Journey</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav__actions">
+        <a class="btn btn--cv" href="assets/docs/cv.pdf" download>
+          Download CV
+          <span class="btn__icon" data-icon="download" aria-hidden="true"></span>
+        </a>
+        <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="home">
+      <canvas class="hero__canvas" id="heroCanvas" aria-hidden="true"></canvas>
+      <div class="hero__grid" aria-hidden="true"></div>
+      <div class="hero__glow" aria-hidden="true"></div>
+
+      <div class="container hero__inner">
+
+        <!-- Left column -->
+        <div class="hero__content">
+          <span class="hero__label seq" id="heroLabel">Co-Founder &bull; Co-CEO &bull; CTO @ ALCHIVON</span>
+
+          <h1 class="hero__title" id="heroTitle">
+            <span class="line"><span class="seg" data-text="Transforming Ideas"></span></span>
+            <span class="line"><span class="seg" data-text="Into "></span><span class="seg gradient-text" data-text="Extraordinary"></span></span>
+            <span class="line"><span class="seg" data-text="Digital Experiences."></span></span>
+          </h1>
+
+          <p class="hero__sub seq">
+            I'm Al-Amin Balogun, a Computer Engineering undergraduate, certified full-stack
+            developer and graphic designer, and Co-Founder, Co-CEO &amp; CTO of ALCHIVON.
+            I build websites, web apps, and mobile apps you can download from Google Play and the App Store.
+          </p>
+
+          <div class="hero__actions seq">
+            <a class="btn btn--primary btn--lg" href="#projects">
+              View My Work <span class="btn__arrow" aria-hidden="true">&rarr;</span>
+            </a>
+            <a class="btn btn--cv btn--lg" href="assets/docs/cv.pdf" download>
+              Download CV <span class="btn__icon" data-icon="download" aria-hidden="true"></span>
+            </a>
+            <a class="btn btn--outline btn--lg" href="#contact">Let's Talk</a>
+          </div>
+        </div>
+
+        <!-- Right column: holographic portrait -->
+        <div class="hero__visual">
+          <div class="holo" id="holo">
+            <div class="holo__halo" aria-hidden="true"></div>
+            <div class="holo__ring" aria-hidden="true"></div>
+            <div class="holo__ring holo__ring--inner" aria-hidden="true"></div>
+            <div class="holo__plate" aria-hidden="true"></div>
+
+            <figure class="holo__figure">
+              <img class="holo__img" id="heroPhoto"
+                   src="assets/img/al-amin-hero.png"
+                   alt="Al-Amin Balogun, Co-Founder and CTO of ALCHIVON"
+                   width="433" height="577" fetchpriority="high"
+                   data-fallback="silhouette" />
+              <div class="holo__rim" aria-hidden="true"></div>
+              <div class="holo__scan" aria-hidden="true"></div>
+            </figure>
+
+            <!-- A "Placeholder" tag is injected here by main.js only when the
+                 real photo is missing, so it can never ship on a real headshot. -->
+          </div>
+
+          <!-- Floating UI cards. Each bobs on its own timing. -->
+          <div class="orbit orbit--react">
+            <div class="orbit__card">
+              <span class="icon-box orbit__icon" data-icon="code" aria-hidden="true"></span>
+              <div>
+                <p class="orbit__title">React</p>
+                <p class="orbit__text">Building interactive user interfaces</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="orbit orbit--code">
+            <div class="code-card" aria-hidden="true">
+              <span class="tok-key">function</span> <span class="tok-fn">AlAmin</span>() {
+              <span class="code-card__indent"><span class="tok-key">return</span> (</span>
+              <span class="code-card__indent">&nbsp;&nbsp;&lt;<span class="tok-fn">div</span> <span class="tok-dim">className</span>=<span class="tok-str">"vision"</span>&gt;</span>
+              <span class="code-card__indent">&nbsp;&nbsp;&nbsp;&nbsp;Build. Innovate. Impact.</span>
+              <span class="code-card__indent">&nbsp;&nbsp;&lt;/<span class="tok-fn">div</span>&gt;</span>
+              <span class="code-card__indent">)</span>
+              }
+            </div>
+          </div>
+
+          <div class="orbit orbit--impact">
+            <div class="impact-card">
+              <p class="impact-card__title">Building Solutions<br />That Create Impact.</p>
+              <div class="impact-card__row">
+                <div><b class="impact-card__num">03</b><span class="impact-card__lbl">Certificates</span></div>
+                <div><b class="impact-card__num">20+</b><span class="impact-card__lbl">Technologies</span></div>
+                <div><b class="impact-card__num">200L</b><span class="impact-card__lbl">Comp. Eng.</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="orbit orbit--ai">
+            <div class="orbit__card">
+              <span class="icon-box orbit__icon" data-icon="ai" aria-hidden="true"></span>
+              <div>
+                <p class="orbit__title">AI Solutions</p>
+                <p class="orbit__text">Smart systems for modern problems</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- ============================================================
+               LIVE WORK REEL
+               ============================================================
+               Replaces the static BLVCKMRKT card that used to sit here.
+               Every frame is a real capture of a site that is live right now,
+               and each one is a link straight to it. main.js cross-fades them
+               and rewrites the address bar; with JS off it holds on the first
+               frame, which is still a working link. -->
+          <div class="orbit orbit--preview">
+            <div class="reel reel--mini" id="workReel">
+              <div class="reel__bar" aria-hidden="true">
+                <i></i><i></i><i></i>
+                <span class="reel__url" id="reelUrl">blvckmrktng.com</span>
+              </div>
+
+              <div class="reel__stage">
+                <a class="reel__slide is-active" href="https://blvckmrktng.com" target="_blank" rel="noopener"
+                   data-url="blvckmrktng.com" data-label="BLVCKMRKT" data-note="E-commerce &middot; client work">
+                  <img src="assets/img/projects/blvckmrkt.jpg" alt="The BLVCKMRKT storefront" loading="lazy" />
+                </a>
+                <a class="reel__slide" href="https://alchivon.com" target="_blank" rel="noopener"
+                   data-url="alchivon.com" data-label="ALCHIVON" data-note="Company website &middot; co-founder">
+                  <img src="assets/img/projects/alchivon.jpg" alt="The ALCHIVON website" loading="lazy" />
+                </a>
+                <a class="reel__slide" href="https://demo-aurora.alchivon.com" target="_blank" rel="noopener"
+                   data-url="demo-aurora.alchivon.com" data-label="Aurora Bistro" data-note="Restaurant &middot; demo build">
+                  <img src="assets/img/projects/aurora.jpg" alt="The Aurora Bistro demo" loading="lazy" />
+                </a>
+                <a class="reel__slide" href="https://demo-summit.alchivon.com" target="_blank" rel="noopener"
+                   data-url="demo-summit.alchivon.com" data-label="Elevate Summit" data-note="Conference &middot; demo build">
+                  <img src="assets/img/projects/summit.jpg" alt="The Elevate Summit demo" loading="lazy" />
+                </a>
+                <a class="reel__slide" href="https://demo-primeestate.alchivon.com" target="_blank" rel="noopener"
+                   data-url="demo-primeestate.alchivon.com" data-label="Prime Estates" data-note="Real estate &middot; demo build">
+                  <img src="assets/img/projects/primeestate.jpg" alt="The Prime Estates demo" loading="lazy" />
+                </a>
+              </div>
+
+              <div class="reel__cap">
+                <b id="reelLabel">BLVCKMRKT</b>
+                <i id="reelNote">E-commerce &middot; client work</i>
+              </div>
+              <div class="reel__dots" id="reelDots" role="tablist" aria-label="Choose a project"></div>
+            </div>
+          </div>
+
+          <div class="orbit orbit--badge">
+            <div class="code-badge" aria-hidden="true">&lt;/&gt;</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sits above the stats bar rather than at the hero's very bottom edge,
+           which the bar now occupies. Hidden on phones, where it would land on
+           top of the portrait. -->
+      <a class="hero__scroll" href="#stats" aria-label="Scroll to content">
+        <span class="hero__scroll-mouse" aria-hidden="true"><span></span></span>
+        <span class="hero__scroll-text">Scroll</span>
+      </a>
+    </section>
+
+    <!-- ================= STATS ================= -->
+    <section class="stats container" id="stats" aria-label="Key numbers">
+      <!-- Every figure here is verifiable: three New Horizons certificates,
+           the stack listed further down the page, one shipped client platform,
+           and the ABUAD graduation year. Nothing that a quick check contradicts. -->
+      <div class="glass stats__bar">
+        <div class="stat">
+          <span class="icon-box" data-icon="cert" aria-hidden="true"></span>
+          <div>
+            <span class="stat__num" data-count="3" data-pad="2">0</span>
+            <span class="stat__label">Professional Certificates</span>
+          </div>
+        </div>
+        <div class="stat">
+          <span class="icon-box" data-icon="stack" aria-hidden="true"></span>
+          <div>
+            <span class="stat__num" data-count="20" data-suffix="+">0</span>
+            <span class="stat__label">Technologies In My Stack</span>
+          </div>
+        </div>
+        <div class="stat">
+          <span class="icon-box" data-icon="folder" aria-hidden="true"></span>
+          <div>
+            <span class="stat__num" data-count="1" data-pad="2">0</span>
+            <span class="stat__label">Client Platform Shipped</span>
+          </div>
+        </div>
+        <div class="stat">
+          <span class="icon-box" data-icon="user" aria-hidden="true"></span>
+          <div>
+            <span class="stat__num" data-count="2030">0</span>
+            <span class="stat__label">Expected Graduation</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section" id="about">
+      <div class="container about__grid">
+
+        <!-- ============================================================
+             ABOUT VIDEO
+             ============================================================
+             A click-to-load facade, not a live <iframe>. Nothing is requested
+             from Google until someone actually presses play: the poster frame
+             is a local file, and main.js only swaps in the youtube-nocookie
+             player on click. That keeps the page fast and keeps a third-party
+             tracker off every visit.
+
+             TO CHANGE THE VIDEO: edit data-yt (the 11-character YouTube ID)
+             and data-credit below, and drop a new poster at
+             assets/img/about-video-poster.jpg. Nothing else needs touching.
+
+             Al-Amin: read the note in ASSETS-TODO.md about this one. -->
+        <div class="about__left">
+        <!-- ============================================================
+             ABOUT VIDEO
+             ============================================================
+             A click-to-load facade, not a live <iframe>. Nothing is requested
+             from Google until someone presses play: the poster is a local
+             file, and main.js only swaps in the youtube-nocookie player on
+             click. Keeps the page fast and a third-party tracker off every
+             visit.
+
+             TO CHANGE THE VIDEO: edit data-yt (the 11-character YouTube ID)
+             and the two caption lines, and drop a new 1120x630 poster at
+             assets/img/about-video-poster.jpg. Nothing else needs touching.
+
+             The channel credit is not decoration - it is what stops a visitor
+             reading someone else's video as Al-Amin's own work. Keep it. -->
+        <div class="about__media reveal-up">
+          <button class="about__video" type="button"
+                  data-yt="NN7YEIlc-Oc"
+                  data-title="Why is a Website Important for your Business"
+                  aria-label="Play the video: Why is a Website Important for your Business">
+            <img class="about__poster" src="assets/img/about-video-poster.jpg"
+                 alt="" width="1120" height="630" loading="lazy" />
+            <span class="about__play-btn" aria-hidden="true"></span>
+            <span class="about__video-cap">
+              <b>Why your business needs a website</b>
+              <i>Video by HubSpot &middot; plays on YouTube</i>
+            </span>
+          </button>
+        </div>
+
+        <!-- Moved out of the media block: it used to be overlaid on the photo,
+             and a signature floating on someone else's video reads as a claim
+             on it. -->
+        <div class="about__sign about__sign--under reveal-up">
+          <img src="assets/img/signature.png" alt="" loading="lazy" onerror="this.remove()" />
+          <span>Watch the video. It explains why your business needs a website or an app better than I can in a paragraph.</span>
+        </div>
+        </div><!-- /.about__left -->
+
+        <div class="about__body">
+          <p class="eyebrow reveal-up">About Me</p>
+          <h2 class="about__title reveal-up">
+            I'm a Problem Solver, Creative Thinker,<br />And Technology Builder.
+          </h2>
+
+          <div class="about__cards stagger">
+            <article class="card id-card">
+              <div class="id-card__head">
+                <span class="icon-box" data-icon="solve" aria-hidden="true"></span>
+                <h3>Problem Solver</h3>
+              </div>
+              <p>I like the tangled problems. The ones that look impossible until you break them apart.</p>
+            </article>
+            <article class="card id-card">
+              <div class="id-card__head">
+                <span class="icon-box" data-icon="create" aria-hidden="true"></span>
+                <h3>Creative Thinker</h3>
+              </div>
+              <p>Design that looks good is the baseline. It also has to make people act.</p>
+            </article>
+            <article class="card id-card">
+              <div class="id-card__head">
+                <span class="icon-box" data-icon="engineer" aria-hidden="true"></span>
+                <h3>Software Engineer</h3>
+              </div>
+              <p>I build things meant to last: scalable, fast, and maintainable a year from now.</p>
+            </article>
+            <article class="card id-card">
+              <div class="id-card__head">
+                <span class="icon-box" data-icon="founder" aria-hidden="true"></span>
+                <h3>Entrepreneur</h3>
+              </div>
+              <p>Co-running ALCHIVON taught me to think about your business, not just your website.</p>
+            </article>
+          </div>
+
+          <!-- Deliberately short. The full three-paragraph version now lives in
+               the More About Me modal, so this column stays close to the height
+               of the video beside it. -->
+          <p class="about__text reveal-up">
+            Computer Engineering undergraduate at Afe Babalola University, certified by
+            New Horizons in <strong>front-end, back-end and graphics design</strong>, and
+            Co-Founder, Co-CEO &amp; CTO of <strong>ALCHIVON</strong>. I build
+            <strong>websites and apps</strong> end to end, with no handing off halfway.
+          </p>
+          <p class="about__text reveal-up">
+            A project isn't finished when it looks good. It's finished when it works for
+            you: when it converts, when your team can update it without calling me,
+            and when it still loads fast on a bad connection.
+          </p>
+
+          <!-- Falls back to the Journey section when JS is off, so the control
+               is never a dead end. -->
+          <a class="btn btn--outline reveal-up" href="#journey" data-open-about>
+            More About Me <span class="btn__arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= JOURNEY ================= -->
+    <section class="section section--tight" id="journey">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">My Journey</p>
+            <h2 class="section-title">The Path That Shaped My Vision</h2>
+          </div>
+        </div>
+
+        <!-- tabindex makes the rail scrollable by keyboard once it overflows
+             on tablet and phone widths -->
+        <div class="timeline timeline--8 reveal-up" id="journeyTimeline"
+             tabindex="0" role="group" aria-label="Career milestones, scrollable">
+          <div class="timeline__track">
+            <div class="timeline__line" aria-hidden="true"><i class="timeline__fill" id="journeyFill"></i></div>
+
+            <article class="tl-step">
+              <div class="tl-step__node" data-icon="design" aria-hidden="true"></div>
+              <span class="tl-step__year">2023</span>
+              <h3>Certified in Graphics Design</h3>
+              <p>New Horizons. Photoshop, Illustrator and CorelDRAW, and why layouts work before building them.</p>
+            </article>
+            <article class="tl-step">
+              <div class="tl-step__node" data-icon="front" aria-hidden="true"></div>
+              <span class="tl-step__year">2023</span>
+              <h3>Certified Front End Developer</h3>
+              <p>HTML, CSS and JavaScript, then React. Static pages turned into real interfaces.</p>
+            </article>
+            <article class="tl-step">
+              <div class="tl-step__node" data-icon="handshake" aria-hidden="true"></div>
+              <span class="tl-step__year">2024</span>
+              <h3>First Paid Contract</h3>
+              <p>BLVCKMRKT. A real business with a real deadline, and everything I knew got tested at once.</p>
+            </article>
+            <article class="tl-step">
+              <div class="tl-step__node" data-icon="server" aria-hidden="true"></div>
+              <span class="tl-step__year">2024</span>
+              <h3>Certified Back End Developer</h3>
+              <p>Go and Node. Databases, auth, and the parts users never see but always feel.</p>
+            </article>
+            <article class="tl-step">
+              <div class="tl-step__node" data-icon="cert" aria-hidden="true"></div>
+              <span class="tl-step__year">2025</span>
+              <h3>Started Computer Engineering</h3>
+              <p>Afe Babalola University. The theory underneath everything I'd been building by feel.</p>
+            </article>
+            <article class="tl-step">
+              <div class="tl-step__node" data-icon="flag" aria-hidden="true"></div>
+              <span class="tl-step__year">2026</span>
+              <h3>Co-Founded ALCHIVON</h3>
+              <p>Freelance work became a company, with a standard I hold every project to.</p>
+            </article>
+            <article class="tl-step">
+              <div class="tl-step__node" data-icon="game" aria-hidden="true"></div>
+              <span class="tl-step__year">Now</span>
+              <h3>Learning Game Development</h3>
+              <p>Blender, Unreal and C#. Learning 3D the same way I learned the web: by shipping.</p>
+            </article>
+            <article class="tl-step tl-step--future">
+              <div class="tl-step__node" data-icon="future" aria-hidden="true"></div>
+              <span class="tl-step__year">2030</span>
+              <h3>The Future&hellip;</h3>
+              <p>Graduation, bigger products, a bigger team, and technology built here for everywhere.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Featured Projects</p>
+            <h2 class="section-title">Some Things I've Built</h2>
+          </div>
+        </div>
+
+        <!-- Every card carries an honest status badge. A build that is genuinely
+             in progress says so, rather than borrowing the credibility of a
+             finished one. -->
+        <div class="projects__grid stagger">
+
+          <!-- BLVCKMRKT - live, and the only paid client platform so far -->
+          <article class="card project-card">
+            <div class="project-card__frame">
+              <img class="project-card__shot" src="assets/img/projects/blvckmrkt.jpg"
+                   alt="The BLVCKMRKT storefront" loading="lazy" />
+              <span class="status status--live">Live</span>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__top">
+                <div>
+                  <h3>BLVCKMRKT</h3>
+                  <p class="project-card__cat">E-Commerce Platform &middot; Client Work</p>
+                </div>
+                <span class="project-card__go" data-icon="arrow-up-right" aria-hidden="true"></span>
+              </div>
+              <p class="project-card__desc">
+                A complete e-commerce platform built from scratch, with secure authentication,
+                an admin dashboard, RESTful APIs and an integrated payment system.
+              </p>
+              <div class="project-card__links">
+                <a class="project-card__link" href="https://blvckmrktng.com" target="_blank" rel="noopener">Visit Site</a>
+              </div>
+              <div class="project-card__tags">
+                <span class="tag">React</span><span class="tag">Tailwind</span><span class="tag">Go</span><span class="tag">MySQL</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- ALCHIVON company site - live -->
+          <article class="card project-card">
+            <div class="project-card__frame">
+              <img class="project-card__shot" src="assets/img/projects/alchivon.jpg"
+                   alt="The ALCHIVON company website" loading="lazy" />
+              <span class="status status--live">Live</span>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__top">
+                <div>
+                  <h3>ALCHIVON</h3>
+                  <p class="project-card__cat">Company Website &middot; Co-Founder</p>
+                </div>
+                <span class="project-card__go" data-icon="arrow-up-right" aria-hidden="true"></span>
+              </div>
+              <p class="project-card__desc">
+                The site for the technology company I co-founded: services, work,
+                process, pricing and team, over a custom design system and 3D scenes.
+              </p>
+              <div class="project-card__links">
+                <a class="project-card__link" href="https://alchivon.com" target="_blank" rel="noopener">Visit Site</a>
+              </div>
+              <div class="project-card__tags">
+                <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Three.js</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- This site. The link only resolves once this is deployed to that
+               domain - which is also the only moment anyone can read this card,
+               so it is never a dead link to a real visitor. -->
+          <article class="card project-card">
+            <div class="project-card__frame">
+              <div class="project-card__ph">
+                <span class="icon-box" data-icon="code" aria-hidden="true"></span>
+                <span>You're looking at it</span>
+              </div>
+              <span class="status status--live">Live</span>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__top">
+                <div>
+                  <h3>This Portfolio</h3>
+                  <p class="project-card__cat">Personal Site</p>
+                </div>
+                <span class="project-card__go" data-icon="arrow-up-right" aria-hidden="true"></span>
+              </div>
+              <p class="project-card__desc">
+                Hand-written HTML, CSS and JavaScript with Three.js scenes. No framework,
+                no build step. It runs by opening a file.
+              </p>
+              <div class="project-card__links">
+                <a class="project-card__link" href="https://portfolio-alamin.alchivon.com" target="_blank" rel="noopener">portfolio-alamin.alchivon.com</a>
+              </div>
+              <div class="project-card__tags">
+                <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Three.js</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- ===== Demo builds =====
+               Not client work - builds made to show range, and labelled as
+               demos so nobody reads them as commissions. Screenshots are real
+               captures of the live pages, and the stacks below were read off
+               the deployed sites rather than assumed. -->
+
+          <article class="card project-card">
+            <div class="project-card__frame">
+              <img class="project-card__shot" src="assets/img/projects/aurora.jpg"
+                   alt="Aurora Bistro, a restaurant website demo" loading="lazy" />
+              <span class="status status--demo">Live Demo</span>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__top">
+                <div>
+                  <h3>Aurora Bistro</h3>
+                  <p class="project-card__cat">Restaurant &middot; Demo Build</p>
+                </div>
+                <span class="project-card__go" data-icon="arrow-up-right" aria-hidden="true"></span>
+              </div>
+              <p class="project-card__desc">
+                A fine-dining site built around the one thing restaurants actually need
+                online: menu, atmosphere, and a reservation that takes three taps.
+              </p>
+              <div class="project-card__links">
+                <a class="project-card__link" href="https://demo-aurora.alchivon.com" target="_blank" rel="noopener">View Demo</a>
+              </div>
+              <div class="project-card__tags">
+                <span class="tag">Next.js</span><span class="tag">React</span><span class="tag">Tailwind</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-card__frame">
+              <img class="project-card__shot" src="assets/img/projects/summit.jpg"
+                   alt="Elevate Summit 2026, a conference website demo" loading="lazy" />
+              <span class="status status--demo">Live Demo</span>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__top">
+                <div>
+                  <h3>Elevate Summit</h3>
+                  <p class="project-card__cat">Conference &middot; Demo Build</p>
+                </div>
+                <span class="project-card__go" data-icon="arrow-up-right" aria-hidden="true"></span>
+              </div>
+              <p class="project-card__desc">
+                An event site with a live countdown, speaker and schedule sections and a
+                ticket flow, hand-built with no framework, and fast on a weak connection.
+              </p>
+              <div class="project-card__links">
+                <a class="project-card__link" href="https://demo-summit.alchivon.com" target="_blank" rel="noopener">View Demo</a>
+              </div>
+              <div class="project-card__tags">
+                <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-card__frame">
+              <img class="project-card__shot" src="assets/img/projects/primeestate.jpg"
+                   alt="Prime Estates, a real estate website demo" loading="lazy" />
+              <span class="status status--demo">Live Demo</span>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__top">
+                <div>
+                  <h3>Prime Estates</h3>
+                  <p class="project-card__cat">Real Estate &middot; Demo Build</p>
+                </div>
+                <span class="project-card__go" data-icon="arrow-up-right" aria-hidden="true"></span>
+              </div>
+              <p class="project-card__desc">
+                Property listings with a multi-filter search across type, price and beds,
+                agent profiles, and a booking request that lands as a real enquiry.
+              </p>
+              <div class="project-card__links">
+                <a class="project-card__link" href="https://demo-primeestate.alchivon.com" target="_blank" rel="noopener">View Demo</a>
+              </div>
+              <div class="project-card__tags">
+                <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- ===== Still in build ===== -->
+
+          <!-- SedOF - genuine client job, still being built -->
+          <article class="card project-card">
+            <div class="project-card__frame">
+              <div class="project-card__ph">
+                <span class="icon-box" data-icon="cart" aria-hidden="true"></span>
+                <span>Screenshot pending</span>
+              </div>
+              <span class="status status--wip">In Development</span>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__top">
+                <div>
+                  <h3>SedOF Furnitures</h3>
+                  <p class="project-card__cat">E-Commerce &middot; Client Work</p>
+                </div>
+              </div>
+              <p class="project-card__desc">
+                A furniture storefront currently in build, with a catalogue, product pages
+                and a checkout flow designed around a physical showroom.
+              </p>
+              <div class="project-card__links">
+                <span class="project-card__link" aria-disabled="true">Currently building</span>
+              </div>
+              <div class="project-card__tags">
+                <span class="tag">React</span><span class="tag">Tailwind</span><span class="tag">MySQL</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Mee-Dah Publishers - genuine client job, still being built -->
+          <article class="card project-card">
+            <div class="project-card__frame">
+              <div class="project-card__ph">
+                <span class="icon-box" data-icon="doc" aria-hidden="true"></span>
+                <span>Screenshot pending</span>
+              </div>
+              <span class="status status--wip">In Development</span>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__top">
+                <div>
+                  <h3>Mee-Dah Publishers</h3>
+                  <p class="project-card__cat">Publishing &middot; Client Work</p>
+                </div>
+              </div>
+              <p class="project-card__desc">
+                A website for a publishing house, with a catalogue, title pages and
+                a structure their team can keep updated without me.
+              </p>
+              <div class="project-card__links">
+                <span class="project-card__link" aria-disabled="true">Currently building</span>
+              </div>
+              <div class="project-card__tags">
+                <span class="tag">React</span><span class="tag">Tailwind</span><span class="tag">Node.js</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3D Game - intentionally no image -->
+          <article class="card project-card">
+            <div class="project-card__frame">
+              <div class="project-card__soon">
+                <span class="icon-box" data-icon="game" aria-hidden="true"></span>
+                <b>COMING SOON</b>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__top">
+                <div>
+                  <h3>3D Game Project</h3>
+                  <p class="project-card__cat">Game Development</p>
+                </div>
+              </div>
+              <p class="project-card__desc">
+                Learning game development the same way I learned the web, by building
+                something and shipping it.
+              </p>
+              <div class="project-card__links">
+                <span class="project-card__link" aria-disabled="true">In production</span>
+              </div>
+              <div class="project-card__tags">
+                <span class="tag">Unreal Engine</span><span class="tag">C#</span><span class="tag">Blender</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SERVICES ================= -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">What I Do</p>
+            <h2 class="section-title">How I Can Help Your Business</h2>
+          </div>
+        </div>
+
+        <div class="services__grid stagger">
+          <article class="card service-card">
+            <span class="icon-box" data-icon="web" aria-hidden="true"></span>
+            <h3>Website Design</h3>
+            <p>Modern, responsive, built to convert.</p>
+          </article>
+          <article class="card service-card">
+            <span class="icon-box" data-icon="app" aria-hidden="true"></span>
+            <h3>Mobile &amp; Web Apps</h3>
+            <p>Published to Google Play and the App Store.</p>
+          </article>
+          <article class="card service-card">
+            <span class="icon-box" data-icon="cart" aria-hidden="true"></span>
+            <h3>E-Commerce</h3>
+            <p>Stores that turn visitors into buyers.</p>
+          </article>
+          <article class="card service-card">
+            <span class="icon-box" data-icon="ui" aria-hidden="true"></span>
+            <h3>UI/UX Design</h3>
+            <p>Interfaces people grasp instantly.</p>
+          </article>
+          <article class="card service-card">
+            <span class="icon-box" data-icon="seo" aria-hidden="true"></span>
+            <h3>SEO Optimization</h3>
+            <p>So customers can actually find you.</p>
+          </article>
+          <article class="card service-card">
+            <span class="icon-box" data-icon="api" aria-hidden="true"></span>
+            <h3>API Integration</h3>
+            <p>Your tools, finally talking properly.</p>
+          </article>
+          <article class="card service-card">
+            <span class="icon-box" data-icon="ai" aria-hidden="true"></span>
+            <h3>AI Solutions</h3>
+            <p>AI that solves a problem, not adds one.</p>
+          </article>
+          <article class="card service-card">
+            <span class="icon-box" data-icon="auto" aria-hidden="true"></span>
+            <h3>Automation</h3>
+            <p>The repetitive work, handled for you.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">My Skills &amp; Expertise</p>
+            <h2 class="section-title">The Tools Behind The Work</h2>
+          </div>
+        </div>
+
+        <div class="skills__grid stagger">
+
+          <article class="card skill-card">
+            <h3>Frontend Development</h3>
+            <div class="skill-row"><span class="skill-row__name">React</span><span class="skill-dots" data-level="5" aria-hidden="true"></span></div>
+            <div class="skill-row"><span class="skill-row__name">Next.js</span><span class="skill-dots" data-level="4" aria-hidden="true"></span></div>
+            <div class="skill-row"><span class="skill-row__name">Vue</span><span class="skill-dots" data-level="3" aria-hidden="true"></span></div>
+            <div class="skill-row"><span class="skill-row__name">HTML / CSS</span><span class="skill-dots" data-level="5" aria-hidden="true"></span></div>
+            <div class="skill-row"><span class="skill-row__name">Tailwind CSS</span><span class="skill-dots" data-level="5" aria-hidden="true"></span></div>
+            <div class="skill-row"><span class="skill-row__name">JavaScript</span><span class="skill-dots" data-level="5" aria-hidden="true"></span></div>
+            <div class="skill-row"><span class="skill-row__name">TypeScript</span><span class="skill-dots" data-level="4" aria-hidden="true"></span></div>
+          </article>
+
+          <article class="card skill-card">
+            <h3>Backend Development</h3>
+            <div class="skill-row"><span class="skill-row__name">Go (Golang)</span><span class="skill-dots" data-level="4" aria-hidden="true"></span></div>
+            <div class="skill-row"><span class="skill-row__name">Node.js</span><span class="skill-dots" data-level="4" aria-hidden="true"></span></div>
+            <div class="skill-row"><span class="skill-row__name">Laravel</span><span class="skill-dots" data-level="3" aria-hidden="true"></span></div>
+            <div class="skill-row"><span class="skill-row__name">MySQL</span><span class="skill-dots" data-level="4" aria-hidden="true"></span></div>
+            <div class="skill-row"><span class="skill-row__name">PostgreSQL</span><span class="skill-dots" data-level="3" aria-hidden="true"></span></div>
+            <div class="skill-row"><span class="skill-row__name">REST APIs</span><span class="skill-dots" data-level="5" aria-hidden="true"></span></div>
+            <div class="skill-row"><span class="skill-row__name">Authentication</span><span class="skill-dots" data-level="4" aria-hidden="true"></span></div>
+          </article>
+
+          <article class="card skill-card">
+            <h3>Tools &amp; Technologies</h3>
+            <div class="skill-row"><span class="skill-row__name">Git / GitHub</span><span class="skill-dots" data-level="5" aria-hidden="true"></span></div>
+            <div class="skill-row"><span class="skill-row__name">Figma</span><span class="skill-dots" data-level="5" aria-hidden="true"></span></div>
+            <div class="skill-row"><span class="skill-row__name">Postman</span><span class="skill-dots" data-level="4" aria-hidden="true"></span></div>
+            <div class="skill-row"><span class="skill-row__name">VS Code</span><span class="skill-dots" data-level="5" aria-hidden="true"></span></div>
+            <div class="skill-row"><span class="skill-row__name">Vercel</span><span class="skill-dots" data-level="4" aria-hidden="true"></span></div>
+            <div class="skill-row"><span class="skill-row__name">Docker</span><span class="skill-dots" data-level="3" aria-hidden="true"></span></div>
+            <div class="skill-row"><span class="skill-row__name">Blender</span><span class="skill-dots" data-level="3" aria-hidden="true"></span></div>
+          </article>
+
+          <article class="card skill-card">
+            <h3>Design &amp; Creative</h3>
+            <div class="skill-row"><span class="skill-row__name">Photoshop</span><span class="skill-dots" data-level="5" aria-hidden="true"></span></div>
+            <div class="skill-row"><span class="skill-row__name">Adobe Illustrator</span><span class="skill-dots" data-level="4" aria-hidden="true"></span></div>
+            <div class="skill-row"><span class="skill-row__name">CorelDRAW</span><span class="skill-dots" data-level="4" aria-hidden="true"></span></div>
+            <div class="skill-row"><span class="skill-row__name">Adobe Animate</span><span class="skill-dots" data-level="3" aria-hidden="true"></span></div>
+            <div class="skill-row"><span class="skill-row__name">UI / UX Design</span><span class="skill-dots" data-level="4" aria-hidden="true"></span></div>
+            <div class="skill-row"><span class="skill-row__name">Brand Identity</span><span class="skill-dots" data-level="4" aria-hidden="true"></span></div>
+            <div class="skill-row"><span class="skill-row__name">Unreal Engine</span><span class="skill-dots" data-level="2" aria-hidden="true"></span></div>
+          </article>
+
+        </div>
+
+        <!-- Kept separate from the rated grid on purpose. Something you are
+             actively learning shouldn't sit in the same column as something
+             you were certified in two years ago. -->
+        <div class="learning reveal-up">
+          <div class="learning__head">
+            <span class="icon-box" data-icon="future" aria-hidden="true"></span>
+            <div>
+              <h3>Currently Learning</h3>
+              <p>Where I'm spending my time outside client work.</p>
+            </div>
+          </div>
+          <div class="learning__tags">
+            <span class="comp">Game Development</span>
+            <span class="comp">2D &amp; 3D Animation</span>
+            <span class="comp">Unreal Engine</span>
+            <span class="comp">Blender</span>
+            <span class="comp">Adobe Animate CC</span>
+            <span class="comp">C#</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= WORK PROCESS ================= -->
+    <section class="section section--tight" id="process">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">My Work Process</p>
+            <h2 class="section-title">From Idea To Impact</h2>
+          </div>
+        </div>
+
+        <div class="timeline timeline--8 reveal-up" id="processTimeline"
+             tabindex="0" role="group" aria-label="Work process steps, scrollable">
+          <div class="timeline__track">
+            <div class="timeline__line" aria-hidden="true"><i class="timeline__fill" id="processFill"></i></div>
+
+            <article class="tl-step">
+              <div class="tl-step__node" data-icon="discovery" aria-hidden="true"></div>
+              <h3>Discovery</h3>
+              <p>We talk about your business, your customers, and what winning looks like.</p>
+            </article>
+            <article class="tl-step">
+              <div class="tl-step__node" data-icon="research" aria-hidden="true"></div>
+              <h3>Research</h3>
+              <p>I study your market and competitors so every decision has a reason behind it.</p>
+            </article>
+            <article class="tl-step">
+              <div class="tl-step__node" data-icon="wireframe" aria-hidden="true"></div>
+              <h3>Wireframe</h3>
+              <p>Structure first. Where everything goes, before anything gets styled.</p>
+            </article>
+            <article class="tl-step">
+              <div class="tl-step__node" data-icon="ui" aria-hidden="true"></div>
+              <h3>Design</h3>
+              <p>Full-fidelity screens you can react to, so there are no surprises later.</p>
+            </article>
+            <article class="tl-step">
+              <div class="tl-step__node" data-icon="code" aria-hidden="true"></div>
+              <h3>Development</h3>
+              <p>Clean, scalable code written to be maintained, not just delivered.</p>
+            </article>
+            <article class="tl-step">
+              <div class="tl-step__node" data-icon="testing" aria-hidden="true"></div>
+              <h3>Testing</h3>
+              <p>Every screen size, every browser, and every edge case I can find.</p>
+            </article>
+            <article class="tl-step">
+              <div class="tl-step__node" data-icon="launch" aria-hidden="true"></div>
+              <h3>Deployment</h3>
+              <p>Domain, hosting, analytics and a handover you can actually follow.</p>
+            </article>
+            <article class="tl-step">
+              <div class="tl-step__node" data-icon="support" aria-hidden="true"></div>
+              <h3>Support</h3>
+              <p>I stay reachable after launch. Sites need care, not abandonment.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CREDENTIALS ================= -->
+    <section class="section" id="proof">
+      <div class="container proof__grid">
+
+        <div>
+          <p class="eyebrow reveal-up">Certifications</p>
+          <h2 class="section-title reveal-up" style="margin-bottom: 26px;">Formally Trained &amp; Certified</h2>
+
+          <!-- Every card opens the real scan. The PDF sits alongside it so anyone
+               who wants to verify the certificate number can download the original. -->
+          <div class="certs__grid stagger">
+            <button class="card cert-card" type="button"
+                    data-cert="assets/img/certs/frontend.jpg"
+                    data-cert-title="Full Stack Web Development (Front End) &middot; New Horizons &middot; Nov 2023"
+                    data-cert-file="assets/docs/cert-frontend-new-horizons.pdf">
+              <div class="cert-card__frame">
+                <img src="assets/img/certs/frontend.jpg"
+                     alt="New Horizons Certificate of Completion, Full Stack Web Development (Front End)"
+                     loading="lazy" width="1400" height="990" />
+                <div class="cert-card__view">View Certificate</div>
+              </div>
+              <div class="cert-card__body">
+                <h3>Front End Development</h3>
+                <p>New Horizons &middot; Nov 2023</p>
+              </div>
+            </button>
+
+            <button class="card cert-card" type="button"
+                    data-cert="assets/img/certs/backend.jpg"
+                    data-cert-title="Full Stack Software Development (Back End) &middot; New Horizons &middot; May 2024"
+                    data-cert-file="assets/docs/cert-backend-new-horizons.pdf">
+              <div class="cert-card__frame">
+                <img src="assets/img/certs/backend.jpg"
+                     alt="New Horizons Certificate of Completion, Full Stack Software Development (Back End)"
+                     loading="lazy" width="1400" height="990" />
+                <div class="cert-card__view">View Certificate</div>
+              </div>
+              <div class="cert-card__body">
+                <h3>Back End Development</h3>
+                <p>New Horizons &middot; May 2024</p>
+              </div>
+            </button>
+
+            <button class="card cert-card" type="button"
+                    data-cert="assets/img/certs/graphic-design.jpg"
+                    data-cert-title="Graphics Design &middot; New Horizons &middot; Nov 2023"
+                    data-cert-file="assets/docs/cert-graphic-design-new-horizons.pdf">
+              <div class="cert-card__frame">
+                <img src="assets/img/certs/graphic-design.jpg"
+                     alt="New Horizons Certificate of Completion, Graphics Design"
+                     loading="lazy" width="1400" height="990" />
+                <div class="cert-card__view">View Certificate</div>
+              </div>
+              <div class="cert-card__body">
+                <h3>Graphics Design</h3>
+                <p>New Horizons &middot; Nov 2023</p>
+              </div>
+            </button>
+          </div>
+
+          <p class="eyebrow reveal-up" style="margin-top: 40px;">Education</p>
+          <div class="edu-list stagger">
+            <article class="card edu-item">
+              <span class="icon-box" data-icon="cert" aria-hidden="true"></span>
+              <div>
+                <h3>Afe Babalola University (ABUAD)</h3>
+                <p>B.Eng. Computer Engineering &middot; currently 200 level</p>
+              </div>
+              <span class="edu-item__year">2030</span>
+            </article>
+            <article class="card edu-item">
+              <span class="icon-box" data-icon="cert" aria-hidden="true"></span>
+              <div>
+                <h3>New Horizons Nigeria</h3>
+                <p>Professional Diploma &middot; Full Stack Web Development</p>
+              </div>
+              <span class="edu-item__year">2024</span>
+            </article>
+            <article class="card edu-item">
+              <span class="icon-box" data-icon="create" aria-hidden="true"></span>
+              <div>
+                <h3>New Horizons Nigeria</h3>
+                <p>Professional Diploma &middot; Graphics Design</p>
+              </div>
+              <span class="edu-item__year">2023</span>
+            </article>
+          </div>
+        </div>
+
+        <div>
+          <p class="eyebrow reveal-up">How I Work</p>
+          <h2 class="section-title reveal-up" style="margin-bottom: 26px;">In My Own Words</h2>
+
+          <figure class="card pullquote reveal-up">
+            <blockquote>
+              I don't just write code. I build solutions that make an impact
+              and solve real problems.
+            </blockquote>
+            <figcaption>
+              <span class="avatar" data-initials="AB" aria-hidden="true"></span>
+              <span>
+                <b>Al-Amin Balogun</b>
+                Co-Founder, Co-CEO &amp; CTO at ALCHIVON
+              </span>
+            </figcaption>
+          </figure>
+
+          <div class="comp-grid stagger">
+            <span class="comp">Problem Solving</span>
+            <span class="comp">Software Architecture</span>
+            <span class="comp">UI/UX Design</span>
+            <span class="comp">Product Development</span>
+            <span class="comp">Brand Strategy</span>
+            <span class="comp">Team Collaboration</span>
+          </div>
+
+          <!-- ==========================================================
+               CLIENT TESTIMONIAL
+               ==========================================================
+               Tommiwa Shittu gave these words himself and said they could
+               be tidied up for publication. For the record, his original,
+               verbatim:
+
+                 "Al-Amin is a very skilled and deligrnt web/app developer
+                  a hardworking guy great personallities and if i have more
+                  job or a friend need a service that he offers i will
+                  definatily introduce him"
+
+               What is published below is that, with the spelling fixed and
+               the run-on split into sentences. No claim has been added that
+               he did not make - the polish is grammar, not content. If he
+               ever asks for a change, change it to whatever he says.
+               ========================================================== -->
+          <article class="card testimonial testimonial--solo">
+            <div class="testimonial__head">
+              <!-- BLVCKMRKT's own mark, taken from blvckmrktng.com. A wide
+                   wordmark in an oval, so it gets a landscape tile rather than
+                   a circular avatar - a circle would cut both ends off it. -->
+              <!-- Not lazy: it is 15KB, and a lazy image that never enters the
+                   viewport check leaves the quote with a blank tile where the
+                   client's logo should be. Not worth the saving. -->
+              <div class="brandmark" aria-hidden="true">
+                <img src="assets/img/blvckmrkt-logo-crop.jpg" alt="" width="424" height="180" />
+              </div>
+              <div>
+                <p class="testimonial__name">Tommiwa Shittu</p>
+                <p class="testimonial__role">CEO &amp; Founder, BLVCKMRKT</p>
+              </div>
+            </div>
+            <p class="testimonial__quote">
+              &ldquo;Al-Amin is a very skilled and diligent web and app developer, a
+              hardworking guy with a great personality. If I have more work, or a friend
+              needs a service that he offers, I will definitely be introducing him.&rdquo;
+            </p>
+            <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= DOWNLOAD CENTER ================= -->
+    <section class="section section--tight" id="downloads">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Download Center</p>
+            <h2 class="section-title">Everything In One Place</h2>
+          </div>
+        </div>
+
+        <div class="downloads__grid stagger">
+          <a class="card dl-card dl-card--primary" href="assets/docs/cv.pdf" download>
+            <div>
+              <h3>Download CV</h3>
+              <p>View and download my latest CV.</p>
+            </div>
+            <span class="icon-box" data-icon="download" aria-hidden="true"></span>
+          </a>
+
+          <!-- Both documents are generated from docs/*.html - edit the HTML and
+               re-export rather than editing the PDFs. See ASSETS-TODO.md. -->
+          <a class="card dl-card" href="assets/docs/portfolio.pdf" download>
+            <div>
+              <h3>Portfolio PDF</h3>
+              <p>Selected work, in four pages.</p>
+            </div>
+            <span class="icon-box" data-icon="pdf" aria-hidden="true"></span>
+          </a>
+
+          <a class="card dl-card" href="assets/docs/company-profile.pdf" download>
+            <div>
+              <h3>Company Profile</h3>
+              <p>What ALCHIVON does, and who's behind it.</p>
+            </div>
+            <span class="icon-box" data-icon="doc" aria-hidden="true"></span>
+          </a>
+
+          <!-- 903 303 5869 is the WhatsApp line. 808 604 8944 is voice only -
+               a wa.me link on that number opens a chat nobody reads. -->
+          <a class="card dl-card" href="https://wa.me/2349033035869?text=Hi%20Al-Amin%2C%20I'd%20like%20to%20schedule%20a%20meeting%20about%20a%20project."
+             target="_blank" rel="noopener">
+            <div>
+              <h3>Schedule a Meeting</h3>
+              <p>Let's discuss your next project.</p>
+            </div>
+            <span class="icon-box" data-icon="calendar" aria-hidden="true"></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TECH STACK ================= -->
+    <section class="section section--tight" id="stack">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Tech Stack</p>
+            <h2 class="section-title">What I Work With</h2>
+          </div>
+        </div>
+
+        <div class="card stack__bar">
+          <!-- Real vendor logos, stored locally in assets/img/tech/ so the page
+               still renders them with no network and straight off the filesystem.
+               main.js clones this track once to make the marquee seamless. -->
+          <div class="stack__track" id="stackTrack">
+            <div class="tech"><span class="tech__mark"><img src="assets/img/tech/react.svg" alt="" loading="lazy" /></span><span class="tech__name">React</span></div>
+            <div class="tech"><span class="tech__mark"><img src="assets/img/tech/nextdotjs.svg" alt="" loading="lazy" /></span><span class="tech__name">Next.js</span></div>
+            <div class="tech"><span class="tech__mark"><img src="assets/img/tech/vuedotjs.svg" alt="" loading="lazy" /></span><span class="tech__name">Vue</span></div>
+            <div class="tech"><span class="tech__mark"><img src="assets/img/tech/typescript.svg" alt="" loading="lazy" /></span><span class="tech__name">TypeScript</span></div>
+            <div class="tech"><span class="tech__mark"><img src="assets/img/tech/javascript.svg" alt="" loading="lazy" /></span><span class="tech__name">JavaScript</span></div>
+            <div class="tech"><span class="tech__mark"><img src="assets/img/tech/html5.svg" alt="" loading="lazy" /></span><span class="tech__name">HTML5</span></div>
+            <div class="tech"><span class="tech__mark"><img src="assets/img/tech/css.svg" alt="" loading="lazy" /></span><span class="tech__name">CSS3</span></div>
+            <div class="tech"><span class="tech__mark"><img src="assets/img/tech/tailwindcss.svg" alt="" loading="lazy" /></span><span class="tech__name">Tailwind</span></div>
+            <div class="tech"><span class="tech__mark"><img src="assets/img/tech/go.svg" alt="" loading="lazy" /></span><span class="tech__name">Go</span></div>
+            <div class="tech"><span class="tech__mark"><img src="assets/img/tech/nodedotjs.svg" alt="" loading="lazy" /></span><span class="tech__name">Node.js</span></div>
+            <div class="tech"><span class="tech__mark"><img src="assets/img/tech/laravel.svg" alt="" loading="lazy" /></span><span class="tech__name">Laravel</span></div>
+            <div class="tech"><span class="tech__mark"><img src="assets/img/tech/mysql.svg" alt="" loading="lazy" /></span><span class="tech__name">MySQL</span></div>
+            <div class="tech"><span class="tech__mark"><img src="assets/img/tech/postgresql.svg" alt="" loading="lazy" /></span><span class="tech__name">PostgreSQL</span></div>
+            <div class="tech"><span class="tech__mark"><img src="assets/img/tech/git.svg" alt="" loading="lazy" /></span><span class="tech__name">Git</span></div>
+            <div class="tech"><span class="tech__mark"><img src="assets/img/tech/github.svg" alt="" loading="lazy" /></span><span class="tech__name">GitHub</span></div>
+            <div class="tech"><span class="tech__mark"><img src="assets/img/tech/docker.svg" alt="" loading="lazy" /></span><span class="tech__name">Docker</span></div>
+            <div class="tech"><span class="tech__mark"><img src="assets/img/tech/vercel.svg" alt="" loading="lazy" /></span><span class="tech__name">Vercel</span></div>
+            <div class="tech"><span class="tech__mark"><img src="assets/img/tech/postman.svg" alt="" loading="lazy" /></span><span class="tech__name">Postman</span></div>
+            <div class="tech"><span class="tech__mark"><img src="assets/img/tech/figma.svg" alt="" loading="lazy" /></span><span class="tech__name">Figma</span></div>
+            <div class="tech"><span class="tech__mark"><img src="assets/img/tech/photoshop.svg" alt="" loading="lazy" /></span><span class="tech__name">Photoshop</span></div>
+            <div class="tech"><span class="tech__mark"><img src="assets/img/tech/illustrator.svg" alt="" loading="lazy" /></span><span class="tech__name">Illustrator</span></div>
+            <div class="tech"><span class="tech__mark"><img src="assets/img/tech/coreldraw.svg" alt="" loading="lazy" /></span><span class="tech__name">CorelDRAW</span></div>
+            <div class="tech"><span class="tech__mark"><img src="assets/img/tech/blender.svg" alt="" loading="lazy" /></span><span class="tech__name">Blender<span class="tech__soon">Learning</span></span></div>
+            <div class="tech"><span class="tech__mark"><img src="assets/img/tech/unrealengine.svg" alt="" loading="lazy" /></span><span class="tech__name">Unreal<span class="tech__soon">Learning</span></span></div>
+            <div class="tech"><span class="tech__mark"><img src="assets/img/tech/csharp.svg" alt="" loading="lazy" /></span><span class="tech__name">C#<span class="tech__soon">Learning</span></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Frequently Asked Questions</p>
+            <h2 class="section-title">Things People Ask Before We Start</h2>
+          </div>
+        </div>
+
+        <div class="faq__grid">
+          <div class="faq__col">
+            <details class="faq-item">
+              <summary>How much do you charge for a project?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+              <div class="faq-item__body">
+                <p>It depends on scope, not on a price list. A landing page and a multi-vendor store are different animals. Tell me what you're building and you'll get a fixed quote with a clear breakdown, so there are no hourly surprises halfway through.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>How long does a project take?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+              <div class="faq-item__body">
+                <p>A landing page is usually one to two weeks. A full business website runs three to five. Web apps and dashboards depend on the feature list, so we scope those in phases. You get the timeline before we start, and I hold to it.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Do you redesign existing websites?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+              <div class="faq-item__body">
+                <p>Often. Sometimes what you need is a redesign, and sometimes it's just speed, structure and better copy on the site you already have. I'll audit it first and tell you honestly which one it is, even when the smaller job is the right answer.</p>
+              </div>
+            </details>
+          </div>
+
+          <div class="faq__col">
+            <details class="faq-item">
+              <summary>Do you provide maintenance and support?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+              <div class="faq-item__body">
+                <p>Yes. Every project includes 30 days of support after launch. After that there's a monthly plan if you'd rather never think about updates, backups or hosting again.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Do you build apps as well as websites?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+              <div class="faq-item__body">
+                <p>Yes. Apps are half of what I do. That covers web apps and dashboards with real logins, databases and APIs behind them, and mobile apps that people download and install from Google Play or the App Store. If you're not sure which one your idea needs, tell me the problem and I'll tell you honestly which is cheaper to run and faster to get in front of people.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Can we work remotely?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+              <div class="faq-item__body">
+                <p>That's how most of my work happens. I'm based in Ogun State, Nigeria and work with clients wherever they are. WhatsApp, email or scheduled calls, whichever keeps you updated without slowing the build down.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FINAL CTA ================= -->
+    <section class="cta section" id="contact">
+      <div class="cta__glow" aria-hidden="true"></div>
+      <canvas class="cta__canvas" id="ctaCanvas" aria-hidden="true"></canvas>
+
+      <div class="container cta__inner">
+        <div class="cta__content">
+          <h2 class="cta__title" id="ctaTitle">
+            <span class="line" data-text="Let's Build Something"></span>
+            <span class="line"><span class="gradient-text" data-text="Extraordinary"></span> <span data-text="Together."></span></span>
+          </h2>
+          <div class="cta__actions">
+            <a class="btn btn--primary btn--lg"
+               href="https://wa.me/2349033035869?text=Hi%20Al-Amin%2C%20I'd%20like%20to%20book%20a%20meeting."
+               target="_blank" rel="noopener">Book a Meeting</a>
+            <a class="btn btn--outline btn--lg" href="mailto:baloalamin27@gmail.com?subject=Project%20enquiry">Send a Message</a>
+            <a class="btn btn--cv btn--lg" href="assets/docs/cv.pdf" download>
+              Download CV <span class="btn__icon" data-icon="download" aria-hidden="true"></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <img class="footer__logo" src="assets/logo/alchivon-logo.png" alt="ALCHIVON" />
+        <p class="footer__tag">Building technology. Creating impact.</p>
+        <div class="footer__social">
+          <a class="social-icon" data-icon="in" href="https://www.linkedin.com/in/al-amin-balogun/" target="_blank" rel="noopener" aria-label="LinkedIn"></a>
+          <a class="social-icon" data-icon="gh" href="https://github.com/Alamin-Balogun/" target="_blank" rel="noopener" aria-label="GitHub"></a>
+          <a class="social-icon" data-icon="ig" href="https://www.instagram.com/amin_b270/" target="_blank" rel="noopener" aria-label="Instagram"></a>
+          <a class="social-icon" data-icon="fb" href="https://web.facebook.com/agent.kyle.27/" target="_blank" rel="noopener" aria-label="Facebook"></a>
+          <a class="social-icon" data-icon="tt" href="https://www.tiktok.com/@alamin183766" target="_blank" rel="noopener" aria-label="TikTok"></a>
+          <a class="social-icon" data-icon="pi" href="https://www.pinterest.com/agent_kyle27/" target="_blank" rel="noopener" aria-label="Pinterest"></a>
+          <a class="social-icon" data-icon="sc" href="https://www.snapchat.com/add/agent_kyle27" target="_blank" rel="noopener" aria-label="Snapchat"></a>
+          <a class="social-icon" data-icon="mail" href="mailto:baloalamin27@gmail.com" aria-label="Email"></a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h4>Quick Links</h4>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#services">Experience</a>
+      </div>
+
+      <div class="footer__col">
+        <h4>More</h4>
+        <a href="#skills">Skills</a>
+        <a href="#journey">Journey</a>
+        <a href="#downloads">Downloads</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer__col footer__contact">
+        <h4>Let's Connect</h4>
+        <a href="mailto:baloalamin27@gmail.com">
+          <span class="fi" data-icon="mail" aria-hidden="true"></span>baloalamin27@gmail.com
+        </a>
+        <a href="tel:+2348086048944">
+          <span class="fi" data-icon="phone" aria-hidden="true"></span>+234 808 604 8944 <em class="fi-note">Call</em>
+        </a>
+        <a href="https://wa.me/2349033035869" target="_blank" rel="noopener">
+          <span class="fi" data-icon="wa" aria-hidden="true"></span>+234 903 303 5869 <em class="fi-note">WhatsApp</em>
+        </a>
+        <a href="https://maps.google.com/?q=Ogun+State,Nigeria" target="_blank" rel="noopener">
+          <span class="fi" data-icon="pin" aria-hidden="true"></span>Ogun State, Nigeria
+        </a>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="footer__bottom">
+        <p>&copy; <span id="year">2026</span> Al-Amin Balogun &middot; ALCHIVON. All rights reserved.</p>
+        <p>Designed &amp; built by Al-Amin Balogun.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= ABOUT ME MODAL ================= -->
+  <div class="lightbox modal" id="aboutModal" role="dialog" aria-modal="true" aria-labelledby="aboutModalTitle" hidden>
+    <div class="card modal__panel" id="aboutModalPanel">
+      <button class="lightbox__close" id="aboutModalClose" type="button" data-icon="close" aria-label="Close"></button>
+
+      <header class="modal__head">
+        <span class="avatar avatar--lg" data-initials="AB" aria-hidden="true"></span>
+        <div>
+          <h2 class="modal__title" id="aboutModalTitle">Al-Amin Balogun</h2>
+          <p class="modal__role">Co-Founder, Co-CEO &amp; CTO at ALCHIVON</p>
+          <p class="modal__where">Ogun State, Nigeria &middot; working with clients anywhere</p>
+        </div>
+      </header>
+
+      <div class="modal__body">
+        <section class="modal__sec">
+          <h3>The short version</h3>
+          <p>
+            I'm a Computer Engineering undergraduate at Afe Babalola University, a certified
+            full-stack web and app developer and graphic designer, and one of the people who started
+            ALCHIVON. I build websites, web apps, and mobile apps for Google Play and the App
+            Store, and I've been doing it since well before university started.
+          </p>
+        </section>
+
+        <section class="modal__sec">
+          <h3>How I got here</h3>
+          <p>
+            I started with graphics design in 2023, because I wanted to make things that looked
+            right before I could make things that worked. Front-end came next, and by 2024 I'd
+            picked up my first paid contract. Back-end followed the same year, mostly because
+            I got tired of building things I couldn't finish on my own. That's the pattern:
+            I learn the next thing when the current thing stops being enough.
+          </p>
+          <p>
+            In 2026 I co-founded ALCHIVON with people who think the same way, and I run the
+            technical side of it.
+          </p>
+        </section>
+
+        <section class="modal__sec">
+          <h3>Training &amp; education</h3>
+          <ul class="modal__list">
+            <li><b>Afe Babalola University (ABUAD)</b>: B.Eng. Computer Engineering, currently 200 level, graduating 2030.</li>
+            <li><b>New Horizons Nigeria</b>: certified in Front End Development, Back End Development and Graphics Design. All three certificates are on this page and the originals are downloadable.</li>
+            <li><b>God With Us Star College</b>: secondary school, graduated 2023. Member of the JET Club throughout, and I ran athletics.</li>
+          </ul>
+        </section>
+
+        <section class="modal__sec">
+          <h3>What I'm building right now</h3>
+          <p>
+            BLVCKMRKT is live, a full e-commerce platform I built end to end for a paying
+            client. SedOF Furnitures and Mee-Dah Publishers are both in development. Three demo
+            builds are live and clickable further up this page. And I'm teaching myself game
+            development, because the next thing has stopped being enough again.
+          </p>
+        </section>
+
+        <section class="modal__sec">
+          <h3>Away from the screen</h3>
+          <p>
+            Gaming, mostly: PUBG Mobile, Call of Duty Mobile and Blood Strike. Otherwise
+            I'm out with my friends. I mention it because you're going to be working with a
+            person, not a CV, and it's worth knowing there's one behind the code.
+          </p>
+        </section>
+
+        <section class="modal__sec">
+          <h3>What you can expect from me</h3>
+          <p>
+            I'll tell you when something is a bad idea, including when the bad idea is mine.
+            I'll give you a timeline before we start and hold to it. And I'd rather hand you a
+            smaller thing that works than a bigger thing that nearly does.
+          </p>
+        </section>
+      </div>
+
+      <footer class="modal__foot">
+        <a class="btn btn--primary" href="https://wa.me/2349033035869?text=Hi%20Al-Amin%2C%20I'd%20like%20to%20talk%20about%20a%20project."
+           target="_blank" rel="noopener">Let's Talk</a>
+        <a class="btn btn--cv" href="assets/docs/cv.pdf" download>
+          Download CV <span class="btn__icon" data-icon="download" aria-hidden="true"></span>
+        </a>
+      </footer>
+    </div>
+  </div>
+
+  <!-- ================= CERTIFICATE LIGHTBOX ================= -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" hidden>
+    <div class="card lightbox__panel" id="lightboxPanel">
+      <p class="lightbox__title" id="lightboxTitle">Certificate</p>
+      <button class="lightbox__close" id="lightboxClose" type="button" data-icon="close" aria-label="Close"></button>
+      <div id="lightboxBody"></div>
+    </div>
+  </div>
+
+  <script src="js/main.js" defer></script>
+
+  <!-- Three.js scenes are INLINED (not external <script src>) so the page runs
+       by simply opening index.html. file:// blocks external module scripts and
+       fetch() via CORS (origin null), but INLINE modules execute, and their
+       `import "three"` resolves through the import map to the CDN, which sends
+       permissive CORS headers. -->
+  <script type="module">
+  import * as THREE from "three";
+  import { SVGLoader } from "three/addons/loaders/SVGLoader.js";
+  import { EffectComposer } from "three/addons/postprocessing/EffectComposer.js";
+  import { RenderPass } from "three/addons/postprocessing/RenderPass.js";
+  import { UnrealBloomPass } from "three/addons/postprocessing/UnrealBloomPass.js";
+
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  /* Cap DPR at 1.5. The hero already carries heavy CSS blur and glow; rendering
+     particles at a 3x retina buffer on top of that is where frames go to die. */
+  const DPR = Math.min(window.devicePixelRatio || 1, 1.5);
+
+  /* ---------- HERO: particle field + wireframe globe ---------- */
+  (function heroScene() {
+    const canvas = document.getElementById("heroCanvas");
+    if (!canvas) return;
+    const parent = canvas.parentElement;
+
+    let renderer;
+    try { renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: false, powerPreference: "high-performance" }); }
+    catch (e) { return; }               // no WebGL - the CSS glow layers stand alone
+
+    let W = parent.clientWidth, H = parent.clientHeight;
+    renderer.setPixelRatio(DPR);
+    renderer.setSize(W, H, false);
+    renderer.outputColorSpace = THREE.SRGBColorSpace;
+
+    const scene = new THREE.Scene();
+    const camera = new THREE.PerspectiveCamera(55, W / H, 0.1, 200);
+    camera.position.z = 26;
+
+    /* Particles - drifting blue dust across the whole hero */
+    const COUNT = window.innerWidth < 768 ? 420 : 900;
+    const pos = new Float32Array(COUNT * 3);
+    const drift = new Float32Array(COUNT);
+    for (let i = 0; i < COUNT; i++) {
+      pos[i * 3]     = (Math.random() - 0.5) * 78;
+      pos[i * 3 + 1] = (Math.random() - 0.5) * 46;
+      pos[i * 3 + 2] = (Math.random() - 0.5) * 40;
+      drift[i] = 0.006 + Math.random() * 0.016;
+    }
+    const pGeo = new THREE.BufferGeometry();
+    pGeo.setAttribute("position", new THREE.BufferAttribute(pos, 3));
+    const pMat = new THREE.PointsMaterial({
+      color: 0x12d8ff, size: 0.16, transparent: true, opacity: 0.75,
+      blending: THREE.AdditiveBlending, depthWrite: false, sizeAttenuation: true
+    });
+    const points = new THREE.Points(pGeo, pMat);
+    scene.add(points);
+
+    /* Wireframe globe sitting behind the portrait, on the right */
+    const globe = new THREE.Group();
+    globe.position.set(9.5, 0.5, -6);
+    scene.add(globe);
+    globe.add(new THREE.LineSegments(
+      new THREE.WireframeGeometry(new THREE.IcosahedronGeometry(9, 3)),
+      new THREE.LineBasicMaterial({ color: 0x0b6cff, transparent: true, opacity: 0.16, blending: THREE.AdditiveBlending, depthWrite: false })
+    ));
+    globe.add(new THREE.LineSegments(
+      new THREE.WireframeGeometry(new THREE.IcosahedronGeometry(9.4, 1)),
+      new THREE.LineBasicMaterial({ color: 0x12d8ff, transparent: true, opacity: 0.26, blending: THREE.AdditiveBlending, depthWrite: false })
+    ));
+
+    function resize() {
+      W = parent.clientWidth; H = parent.clientHeight;
+      if (!W || !H) return;
+      camera.aspect = W / H; camera.updateProjectionMatrix();
+      renderer.setSize(W, H, false);
+
+      /* The globe used to be switched off below 900px, which stripped the one
+         piece of real 3D out of the hero on every phone. It is not hidden any
+         more - it is re-aimed. On desktop it sits behind the portrait in the
+         right-hand column; in the single-column layout the portrait moves to
+         the top and centre, so the globe follows it there and shrinks to fit
+         the much narrower frustum (at a 0.43 aspect the visible width at z=0
+         is only ~12 units, and the globe's radius is 9). */
+      const narrow = W <= 900;
+      if (narrow) {
+        globe.position.set(0, 4.6, -6);
+        globe.scale.setScalar(0.62);
+      } else {
+        globe.position.set(9.5, 0.5, -6);
+        globe.scale.setScalar(1);
+      }
+      globe.visible = true;
+    }
+    resize();
+    window.addEventListener("resize", resize, { passive: true });
+    renderer.render(scene, camera);      // static first frame, see note in the CTA scene
+
+    let visible = true;
+    new IntersectionObserver((e) => { visible = e[0].isIntersecting; }, { threshold: 0 }).observe(parent);
+
+    const parallax = { x: 0, y: 0, tx: 0, ty: 0 };
+    if (!reduceMotion) {
+      window.addEventListener("pointermove", (e) => {
+        parallax.tx = (e.clientX / window.innerWidth - 0.5) * 2;
+        parallax.ty = (e.clientY / window.innerHeight - 0.5) * 2;
+      }, { passive: true });
+    }
+
+    const arr = pGeo.attributes.position.array;
+    function frame() {
+      requestAnimationFrame(frame);
+      if (!visible || document.hidden) return;
+
+      if (!reduceMotion) {
+        for (let i = 0; i < COUNT; i++) {
+          arr[i * 3 + 1] += drift[i];
+          if (arr[i * 3 + 1] > 23) arr[i * 3 + 1] = -23;
+        }
+        pGeo.attributes.position.needsUpdate = true;
+        globe.rotation.y += 0.0016;
+        globe.rotation.x = Math.sin(performance.now() * 0.00016) * 0.12;
+
+        /* Damped follow - the raw pointer value would feel mechanical. */
+        parallax.x += (parallax.tx - parallax.x) * 0.035;
+        parallax.y += (parallax.ty - parallax.y) * 0.035;
+        camera.position.x = parallax.x * 1.6;
+        camera.position.y = -parallax.y * 1.0;
+        camera.lookAt(0, 0, 0);
+      }
+      renderer.render(scene, camera);
+    }
+    frame();
+  })();
+
+  /* ---------- FINAL CTA: extruded ALCHIVON logo ---------- */
+  (function ctaScene() {
+    const canvas = document.getElementById("ctaCanvas");
+    if (!canvas) return;
+    const parent = canvas.parentElement;
+
+    let renderer;
+    try { renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true, powerPreference: "high-performance" }); }
+    catch (e) { return; }
+
+    let W = parent.clientWidth, H = parent.clientHeight;
+    renderer.setPixelRatio(DPR);
+    renderer.setSize(W, H, false);
+    renderer.outputColorSpace = THREE.SRGBColorSpace;
+
+    const scene = new THREE.Scene();
+    const camera = new THREE.PerspectiveCamera(40, W / H, 0.1, 100);
+    camera.position.z = 16;
+
+    scene.add(new THREE.AmbientLight(0x334466, 1.4));
+    const l1 = new THREE.PointLight(0x12d8ff, 60, 60); l1.position.set(6, 6, 10); scene.add(l1);
+    const l2 = new THREE.PointLight(0x0b6cff, 45, 60); l2.position.set(-7, -3, 6); scene.add(l2);
+
+    /* Logo sits to the right of the CTA copy, matching the company site.
+       x is tuned so the mark clears the 620px copy column at 1440px wide. */
+    const holder = new THREE.Group();
+    holder.position.set(6.2, 0, 0);
+    scene.add(holder);
+    const spinner = new THREE.Group();
+    holder.add(spinner);
+
+    const glowMat = new THREE.MeshStandardMaterial({
+      color: 0x12d8ff, emissive: 0x0b6cff, emissiveIntensity: 0.95,
+      metalness: 0.6, roughness: 0.25
+    });
+
+    /* Same extrusion path as the company site: the brand mark → ExtrudeGeometry.
+       The SVG is inlined rather than fetched because file:// treats the page as
+       origin "null" and blocks fetch() - inline text always works. The identical
+       file also lives at assets/logo/alchivon-logo.svg for other uses. */
+    const LOGO_SVG = `<svg xmlns="http://www.w3.org/2000/svg" width="257" height="144" viewBox="0 0 257 144" version="1.1"><path d="M 111 10.706 C 105.380 12.760, 103.609 17.962, 107.043 22.327 L 109.085 24.924 142.508 25.212 C 178.402 25.521, 177.869 25.442, 179.455 30.733 C 179.944 32.367, 179.448 33.643, 177.608 35.483 L 175.091 38 126.045 38 C 78.333 38, 76.946 38.054, 75 40 C 72.306 42.694, 72.358 48.109, 75.103 50.595 C 77.056 52.364, 79.555 52.536, 110.141 53 C 145.919 53.543, 144.952 53.371, 144.985 59.193 C 145.014 64.399, 142.581 65, 121.466 65 C 99.804 65, 98 65.574, 98 72.466 C 98 79.259, 100.424 80, 122.635 80 C 140.667 80, 142.138 80.138, 144 82 C 145.100 83.100, 146 84.900, 146 86 C 146 87.100, 145.100 88.900, 144 90 C 142.074 91.926, 140.667 92, 106.135 92 C 71.365 92, 70.189 92.063, 67.635 94.073 C 64.191 96.782, 64.043 101.752, 67.314 104.826 L 69.629 107 122.659 107 C 181.255 107, 179 106.750, 179 113.257 C 179 118.818, 178.112 119, 151.039 119 C 122.793 119, 121.909 119.220, 121.709 126.300 C 121.501 133.634, 120.611 133.465, 161.113 133.786 C 199.431 134.091, 204.684 133.665, 213.733 129.522 C 225.182 124.280, 239.103 106.104, 240.682 94.337 C 241.611 87.409, 241.586 87.402, 211.848 86.591 C 188.678 85.959, 185.170 85.650, 182.515 84.006 C 173.524 78.437, 173.997 64.343, 183.347 59.226 C 186.077 57.731, 190.252 57.459, 214.499 57.190 C 248.137 56.819, 247.439 57.061, 246.823 45.981 C 245.907 29.500, 231.006 14.177, 212.918 11.114 C 206.202 9.977, 114.004 9.608, 111 10.706 M 48 40 C 45.473 42.527, 45.433 47.079, 47.912 50.139 C 49.547 52.159, 50.715 52.500, 56 52.500 C 61.285 52.500, 62.453 52.159, 64.088 50.139 C 66.574 47.070, 66.521 42.936, 63.961 40.189 C 61.119 37.138, 50.982 37.018, 48 40 M 12.174 67.314 C 9.290 70.385, 9.403 74.493, 12.455 77.545 L 14.909 80 49.780 80 L 84.651 80 86.826 77.686 C 89.593 74.740, 89.676 69.676, 87 67 C 85.075 65.075, 83.667 65, 49.674 65 L 14.349 65 12.174 67.314 M 41.635 94.073 C 38.349 96.657, 38.073 101.628, 41.039 104.811 C 43.861 107.841, 52.625 107.929, 55.811 104.961 C 61.283 99.864, 56.847 92, 48.500 92 C 45.735 92, 43.357 92.718, 41.635 94.073 M 94.557 122.223 C 90.358 128.216, 95.117 134.532, 103.242 133.751 C 109.034 133.194, 111 131.347, 111 126.464 C 111 121.815, 108.397 120, 101.728 120 C 97.060 120, 95.851 120.375, 94.557 122.223" stroke="none" fill="#12D8FF" fill-rule="evenodd"/></svg>`;
+
+    try {
+      const paths = new SVGLoader().parse(LOGO_SVG).paths;
+      const shapeGroup = new THREE.Group();
+      let count = 0;
+      for (const p of paths) {
+        for (const shape of SVGLoader.createShapes(p)) {
+          const geo = new THREE.ExtrudeGeometry(shape, {
+            depth: 12, bevelEnabled: true, bevelThickness: 3,
+            bevelSize: 2, bevelSegments: 3, steps: 1
+          });
+          shapeGroup.add(new THREE.Mesh(geo, glowMat));
+          count++;
+        }
+      }
+      if (count) {
+        /* Normalise: SVG units are arbitrary, so centre and scale to fit. */
+        const box = new THREE.Box3().setFromObject(shapeGroup);
+        const size = new THREE.Vector3(); box.getSize(size);
+        const center = new THREE.Vector3(); box.getCenter(center);
+        shapeGroup.position.sub(center);
+        const wrap = new THREE.Group();
+        wrap.add(shapeGroup);
+        wrap.scale.setScalar(8.6 / Math.max(size.x, size.y));
+        wrap.rotation.x = Math.PI;          // SVG Y axis points down
+        spinner.add(wrap);
+      }
+    } catch (e) { /* the CSS radial glow still carries the section */ }
+
+    /* Bloom is what makes the mark glow rather than just sit there. */
+    const composer = new EffectComposer(renderer);
+    composer.setPixelRatio(DPR);
+    composer.setSize(W, H);
+    composer.addPass(new RenderPass(scene, camera));
+    composer.addPass(new UnrealBloomPass(new THREE.Vector2(W, H), 0.85, 0.62, 0.2));
+
+    function resize() {
+      W = parent.clientWidth; H = parent.clientHeight;
+      if (!W || !H) return;
+      camera.aspect = W / H; camera.updateProjectionMatrix();
+      renderer.setSize(W, H, false);
+      composer.setSize(W, H);
+      /* Below 900px the copy stacks full-width, so the mark centres behind it
+         at reduced size and low enough opacity to keep the text readable. */
+      holder.position.x = W > 900 ? 6.2 : 0;
+      holder.position.z = W > 900 ? 0 : -4;
+      holder.scale.setScalar(W > 900 ? 1 : 0.66);
+    }
+    resize();
+    window.addEventListener("resize", resize, { passive: true });
+
+    /* Paint one frame up front. The animation loop only runs while the section
+       is on screen, and rAF is suspended entirely in background tabs - without
+       this the logo would be missing on the first paint after a scroll. */
+    composer.render();
+
+    let visible = false;
+    new IntersectionObserver((e) => { visible = e[0].isIntersecting; }, { threshold: 0 }).observe(parent);
+
+    const pointer = { x: 0, y: 0, cx: 0, cy: 0 };
+    window.addEventListener("pointermove", (e) => {
+      const r = parent.getBoundingClientRect();
+      pointer.x = ((e.clientX - r.left) / r.width - 0.5) * 2;
+      pointer.y = ((e.clientY - r.top) / r.height - 0.5) * 2;
+    }, { passive: true });
+
+    function frame() {
+      requestAnimationFrame(frame);
+      if (!visible || document.hidden) return;
+
+      pointer.cx += (pointer.x - pointer.cx) * 0.05;
+      pointer.cy += (pointer.y - pointer.cy) * 0.05;
+
+      /* The mark sways around face-on rather than spinning through 360°.
+         A wordmark on a continuous Y spin spends most of its time edge-on,
+         reading as a flickering sliver instead of as the brand. */
+      if (reduceMotion) {
+        spinner.rotation.y = pointer.cx * 0.35;
+        spinner.rotation.x = pointer.cy * 0.18;
+      } else {
+        const t = performance.now();
+        spinner.rotation.y = Math.sin(t * 0.00035) * 0.42 + pointer.cx * 0.32;
+        spinner.rotation.x = Math.sin(t * 0.00052) * 0.09 + pointer.cy * 0.16;
+        holder.position.y = Math.sin(t * 0.0006) * 0.24;
+      }
+      composer.render();
+    }
+    frame();
+  })();
+  </script>
+
+</body>
+</html>

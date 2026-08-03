@@ -1,0 +1,12 @@
+# Personal documents. Scans of the New Horizons certificates.
+# The site links to the certificate cards, not to these files.
+certificates/
+
+# Machine-local editor settings
+.claude/settings.local.json
+
+# OS junk
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store

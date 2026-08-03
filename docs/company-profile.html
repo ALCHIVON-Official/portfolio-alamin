@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>ALCHIVON · Company Profile</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+/* ============================================================
+   ALCHIVON - COMPANY PROFILE PDF
+   Source for assets/docs/company-profile.pdf. Four A4 pages.
+
+   IMPORTANT - where this content came from:
+   every service, process step, founder name and contact detail
+   below was read off the live alchivon.com, not invented here.
+   The one thing deliberately LEFT OUT is the headline stat row
+   on the site ("50+ projects, 30+ clients, 99% satisfaction").
+   With one named client publicly listed, those numbers would be
+   the first thing a careful prospect checked and the first thing
+   they'd disbelieve - and this document has to survive that check.
+   Anything still unknown is flagged in yellow so it cannot ship
+   by accident.
+   ============================================================ */
+:root{
+  --bg:#030303; --card:#0B0F14; --primary:#12D8FF; --secondary:#0B6CFF;
+  --white:#fff; --gray:#A7A7A7; --border:rgba(255,255,255,.10);
+  --font-head:"Space Grotesk",system-ui,sans-serif;
+  --font-body:"Inter",system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+body{font-family:var(--font-body);background:#1a1a1a;display:flex;flex-direction:column;align-items:center;gap:8mm;padding:24px;}
+
+.sheet{
+  width:210mm;height:297mm;background:var(--bg);color:var(--white);
+  position:relative;overflow:hidden;padding:16mm 15mm 14mm;display:flex;flex-direction:column;
+}
+.sheet::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(ellipse 70% 40% at 88% -6%, rgba(11,108,255,.30), transparent 62%),
+    radial-gradient(ellipse 60% 34% at 4% 104%, rgba(18,216,255,.14), transparent 66%);
+}
+.sheet > *{position:relative;}
+.grid-bg{
+  position:absolute;inset:0;pointer-events:none;opacity:.5;
+  background-image:linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);
+  background-size:14mm 14mm;
+  -webkit-mask-image:radial-gradient(ellipse 80% 70% at 50% 40%,#000 30%,transparent 100%);
+          mask-image:radial-gradient(ellipse 80% 70% at 50% 40%,#000 30%,transparent 100%);
+}
+
+.eyebrow{font-family:var(--font-head);font-size:8pt;font-weight:600;letter-spacing:.22em;
+         text-transform:uppercase;color:var(--primary);margin-bottom:3mm;}
+h1{font-family:var(--font-head);font-size:32pt;font-weight:700;line-height:1.06;letter-spacing:-.02em;}
+h2{font-family:var(--font-head);font-size:17pt;font-weight:700;line-height:1.15;margin-bottom:5mm;}
+.grad{background:linear-gradient(100deg,var(--primary),var(--secondary));
+      -webkit-background-clip:text;background-clip:text;color:transparent;}
+p{font-size:9.5pt;line-height:1.6;color:var(--gray);}
+.sectionhead{margin-bottom:6mm;}
+.rule{height:1px;background:linear-gradient(90deg,var(--primary),transparent);margin:9mm 0 7mm;}
+
+.cover{justify-content:center;}
+.cover .mark{width:38mm;margin-bottom:12mm;}
+.cover .lede{font-size:11.5pt;line-height:1.6;color:var(--gray);max-width:140mm;}
+.cover .foot{position:absolute;left:15mm;right:15mm;bottom:14mm;display:flex;justify-content:space-between;
+             font-size:8pt;color:#5f6b78;font-family:var(--font-head);letter-spacing:.1em;text-transform:uppercase;}
+
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:4mm;}
+.card{border:1px solid var(--border);border-radius:3.5mm;background:var(--card);padding:5mm;position:relative;}
+.card h3{font-family:var(--font-head);font-size:10.5pt;font-weight:600;margin-bottom:2mm;}
+.card p{font-size:8.5pt;line-height:1.5;}
+.card .soon{position:absolute;top:4mm;right:4.5mm;font-family:var(--font-head);font-size:6.5pt;
+            font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#ffce6a;
+            border:1px solid rgba(255,206,106,.42);border-radius:99mm;padding:1mm 2.6mm;}
+
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:3.5mm;}
+.step{border:1px solid var(--border);border-radius:3mm;background:var(--card);padding:4mm;}
+.step b{display:block;font-family:var(--font-head);font-size:13pt;font-weight:700;color:var(--primary);line-height:1;margin-bottom:2mm;}
+.step span{display:block;font-family:var(--font-head);font-size:8.5pt;font-weight:600;margin-bottom:1.4mm;}
+.step p{font-size:7.6pt;line-height:1.45;}
+
+.pills{display:grid;grid-template-columns:repeat(4,1fr);gap:3mm;}
+.pill{border:1px solid var(--border);border-radius:2.6mm;background:var(--card);padding:3.4mm;text-align:center;}
+.pill b{display:block;font-family:var(--font-head);font-size:8.5pt;font-weight:600;margin-bottom:1mm;}
+.pill p{font-size:7.4pt;line-height:1.4;}
+
+.founders{display:grid;grid-template-columns:1fr 1fr;gap:5mm;}
+.founder{border:1px solid var(--border);border-radius:3.5mm;background:var(--card);padding:6mm;}
+.founder .av{width:16mm;height:16mm;border-radius:50%;display:grid;place-items:center;margin-bottom:4mm;
+             font-family:var(--font-head);font-size:13pt;font-weight:700;color:#03121a;
+             background:linear-gradient(135deg,var(--primary),var(--secondary));}
+.founder h3{font-family:var(--font-head);font-size:12pt;font-weight:600;}
+.founder .role{font-family:var(--font-head);font-size:8pt;font-weight:600;color:var(--primary);margin:1.4mm 0 3mm;}
+.founder p{font-size:8.6pt;line-height:1.55;}
+.founder .flinks{margin-top:4mm;padding-top:3.4mm;border-top:1px solid var(--border);
+                 display:grid;gap:1.8mm;}
+.founder .flinks a{display:block;font-size:8pt;line-height:1.35;color:#93a2b2;
+                   text-decoration:none;word-break:break-word;}
+
+.worklist{display:grid;gap:3mm;}
+.work{display:flex;align-items:center;gap:4mm;border:1px solid var(--border);border-radius:3mm;
+      background:var(--card);padding:3.6mm 4.5mm;}
+.work b{font-family:var(--font-head);font-size:9.5pt;font-weight:600;flex:none;width:44mm;}
+.work span{font-size:8.4pt;color:var(--gray);flex:1;}
+.work em{font-style:normal;font-family:ui-monospace,Consolas,monospace;font-size:7.8pt;color:var(--primary);}
+
+.cta{border:1px solid rgba(18,216,255,.32);border-radius:4mm;padding:8mm;margin-top:auto;
+     background:linear-gradient(140deg,rgba(18,216,255,.10),rgba(11,108,255,.05));}
+.cta .lines{display:grid;grid-template-columns:repeat(2,1fr);gap:3.5mm 8mm;margin-top:5mm;}
+.cta .lines div{font-size:9.5pt;color:var(--white);}
+.cta .lines b{display:block;font-family:var(--font-head);font-size:7.5pt;font-weight:600;
+              letter-spacing:.16em;text-transform:uppercase;color:var(--primary);margin-bottom:1.2mm;}
+.pagenum{position:absolute;right:15mm;bottom:9mm;font-family:var(--font-head);font-size:7.5pt;
+         letter-spacing:.14em;color:#5f6b78;}
+
+/* Unconfirmed values are visibly flagged so they can never print unnoticed. */
+.todo{background:#fff3cd;color:#7a5b00;border:1px dashed #d9a800;border-radius:1mm;padding:0 1.4mm;font-size:8pt;}
+
+@page{size:A4;margin:0;}
+@media print{
+  body{background:#fff;padding:0;gap:0;display:block;}
+  .sheet{page-break-after:always;}
+  .sheet:last-child{page-break-after:auto;}
+}
+</style>
+</head>
+<body>
+
+<!-- ==================== 1. COVER ==================== -->
+<section class="sheet cover">
+  <div class="grid-bg"></div>
+  <img class="mark" src="../assets/logo/alchivon-logo.png" alt="ALCHIVON" />
+  <p class="eyebrow">Company Profile &middot; 2026</p>
+  <h1>Technology That<br />Moves Business<br /><span class="grad">Forward</span>.</h1>
+  <div class="rule"></div>
+  <p class="lede">
+    ALCHIVON designs world-class websites, applications and digital products that help
+    businesses grow faster. Two builders, not an agency you'll never hear from. You
+    work directly with the people writing the code.
+  </p>
+  <div class="foot"><span>alchivon.com</span><span>alchivonofficial@gmail.com</span></div>
+</section>
+
+<!-- ==================== 2. WHO WE ARE / WHAT WE BUILD ==================== -->
+<section class="sheet">
+  <div class="grid-bg"></div>
+  <div class="sectionhead">
+    <p class="eyebrow">Who We Are</p>
+    <h2>A technology company built by <span class="grad">people who ship</span>.</h2>
+    <p>
+      ALCHIVON is a multi-purpose technology company working across web development,
+      software, e-commerce, AI automation and digital products, with game development as
+      our long-term flagship. We are deliberately small: the people who quote your project
+      are the people who build it, launch it and keep it running afterwards. Nothing is
+      handed to a team you never meet.
+    </p>
+  </div>
+
+  <p class="eyebrow">What We Build</p>
+  <div class="cards">
+    <div class="card"><h3>Website Development</h3><p>Landing pages, corporate sites, portfolios, real estate, healthcare, construction, restaurants and schools.</p></div>
+    <div class="card"><h3>Mobile Apps</h3><p>High-performance mobile applications for Android and iOS, built with Flutter and React Native.</p></div>
+    <div class="card"><h3>E-Commerce</h3><p>Online stores with payment integration, inventory and delivery handling built in from the start.</p></div>
+    <div class="card"><h3>AI Automation</h3><p>Chatbots, automation, CRM and AI assistants that take repetitive work off your team.</p></div>
+    <div class="card"><h3>SaaS Platforms</h3><p>Custom dashboards, admin panels, subscription billing and management systems.</p></div>
+    <div class="card"><span class="soon">Coming Soon</span><h3>Game Development</h3><p>Immersive games and interactive worlds. Our long-term flagship, currently in the works.</p></div>
+  </div>
+
+  <div style="margin-top:8mm">
+    <p class="eyebrow">Why Clients Choose Us</p>
+    <div class="pills">
+      <div class="pill"><b>Fast Delivery</b><p>We respect your time and deliver on it.</p></div>
+      <div class="pill"><b>Premium UI/UX</b><p>Design that drives results, not just applause.</p></div>
+      <div class="pill"><b>SEO Ready</b><p>Structured to rank and be found.</p></div>
+      <div class="pill"><b>Lightning Fast</b><p>Optimised for real-world connections.</p></div>
+      <div class="pill"><b>Secure</b><p>Top-tier security as standard.</p></div>
+      <div class="pill"><b>Responsive</b><p>Right on every device and screen size.</p></div>
+      <div class="pill"><b>Scalable</b><p>Built to grow with your business.</p></div>
+      <div class="pill"><b>Future Proof</b><p>Modern technologies, maintainable later.</p></div>
+    </div>
+  </div>
+
+  <div class="pagenum">02</div>
+</section>
+
+<!-- ==================== 3. PROCESS + WORK ==================== -->
+<section class="sheet">
+  <div class="grid-bg"></div>
+  <div class="sectionhead">
+    <p class="eyebrow">Our Process</p>
+    <h2>Simple process. <span class="grad">Powerful results</span>.</h2>
+  </div>
+
+  <div class="steps" style="margin-bottom:4mm">
+    <div class="step"><b>01</b><span>Discovery</span><p>We learn about your goals and your audience.</p></div>
+    <div class="step"><b>02</b><span>Planning</span><p>We build a strategy and a project roadmap.</p></div>
+    <div class="step"><b>03</b><span>Design</span><p>We design the UI/UX before any code is written.</p></div>
+    <div class="step"><b>04</b><span>Development</span><p>We build with clean, scalable code.</p></div>
+  </div>
+  <div class="steps" style="margin-bottom:9mm">
+    <div class="step"><b>05</b><span>Testing</span><p>We test everything for quality and speed.</p></div>
+    <div class="step"><b>06</b><span>Launch</span><p>We deploy and take your project live.</p></div>
+    <div class="step"><b>07</b><span>Support</span><p>Ongoing support and updates after launch.</p></div>
+    <div class="step"><b>+</b><span>Pricing</span><p>Starter, Business and Enterprise, or a custom quote.</p></div>
+  </div>
+
+  <p class="eyebrow">Recent Work</p>
+  <div class="worklist">
+    <div class="work"><b>BLVCKMRKT</b><span>Fashion e-commerce &middot; client work</span><em>blvckmrktng.com</em></div>
+    <div class="work"><b>Aurora Bistro</b><span>Restaurant &middot; fine dining</span><em>demo-aurora.alchivon.com</em></div>
+    <div class="work"><b>Elevate Summit</b><span>Event &middot; conference</span><em>demo-summit.alchivon.com</em></div>
+    <div class="work"><b>Prime Estate</b><span>Real estate &middot; property</span><em>demo-primeestate.alchivon.com</em></div>
+    <div class="work"><b>MediCare</b><span>Healthcare &middot; medical clinic</span><em>demo-medicare.alchivon.com</em></div>
+    <div class="work"><b>LexFord Law</b><span>Legal &middot; law firm</span><em>demo-lexford.alchivon.com</em></div>
+    <div class="work"><b>CreativeForge</b><span>Agency &middot; creative studio</span><em>demo-creativeforge.alchivon.com</em></div>
+    <div class="work"><b>FitElite</b><span>Fitness &middot; gym &amp; training</span><em>demo-fitelite.alchivon.com</em></div>
+  </div>
+
+  <div class="pagenum">03</div>
+</section>
+
+<!-- ==================== 4. FOUNDERS + CONTACT ==================== -->
+<section class="sheet">
+  <div class="grid-bg"></div>
+  <div class="sectionhead">
+    <p class="eyebrow">The People Behind It</p>
+    <h2>Two builders. <span class="grad">You work with us directly</span>.</h2>
+  </div>
+
+  <div class="founders" style="margin-bottom:8mm">
+    <div class="founder">
+      <div class="av">AB</div>
+      <h3>Al-Amin Balogun</h3>
+      <p class="role">Co-Founder &middot; Co-CEO &middot; CTO</p>
+      <p>
+        Builds the sites and apps, ships the code, and keeps them running after launch
+        and shares pricing and contracts with Chijindu. Certified in front-end
+        development, back-end development and graphic design, and a Computer Engineering
+        undergraduate at Afe Babalola University.
+      </p>
+      <div class="flinks">
+        <a href="https://portfolio-alamin.alchivon.com">portfolio-alamin.alchivon.com</a>
+        <a href="https://github.com/Alamin-Balogun">github.com/Alamin-Balogun</a>
+        <a href="mailto:baloalamin27@gmail.com">baloalamin27@gmail.com</a>
+      </div>
+    </div>
+    <div class="founder">
+      <div class="av">CF</div>
+      <h3>Chijindu Nwigwe Francis</h3>
+      <p class="role">Co-Founder &middot; Co-CEO &middot; CFO</p>
+      <p>
+        Builds and ships alongside Al-Amin, keeps client sites running after launch,
+        and shares pricing and contracts with him. Self-taught in front-end and
+        back-end development, graphic design and CAD, and an Aeronautical and
+        Astronautical Engineering undergraduate at Afe Babalola University.
+      </p>
+      <div class="flinks">
+        <a href="https://portfolio-chijindu.alchivon.com">portfolio-chijindu.alchivon.com</a>
+        <a href="https://github.com/CJTHEGREAT123">github.com/CJTHEGREAT123</a>
+        <a href="mailto:chijindufrancis2007@gmail.com">chijindufrancis2007@gmail.com</a>
+      </div>
+    </div>
+  </div>
+
+  <p class="eyebrow">Company Details</p>
+  <div class="cards" style="margin-bottom:8mm">
+    <div class="card"><h3>Founded</h3><p>2026</p></div>
+    <div class="card"><h3>Based in</h3><p>Ogun State, Nigeria &middot; working with clients worldwide</p></div>
+    <div class="card"><h3>Registration</h3><p>Registered in Nigeria &middot; Company Registration No. 9577449</p></div>
+    <div class="card"><h3>How we work</h3><p>Remote-first &middot; both founders available on call, chat and email through the build</p></div>
+  </div>
+
+  <div class="cta">
+    <p class="eyebrow" style="margin-bottom:2mm">Get In Touch</p>
+    <h2 style="margin-bottom:2mm">Tell us what you're building.</h2>
+    <p>We usually reply within a few hours.</p>
+    <div class="lines">
+      <div><b>Email</b>alchivonofficial@gmail.com</div>
+      <div><b>Website</b>alchivon.com</div>
+      <div><b>WhatsApp &middot; Line 1</b>0808 604 8944</div>
+      <div><b>WhatsApp &middot; Line 2</b>0907 218 0305</div>
+    </div>
+  </div>
+
+  <div class="pagenum">04</div>
+</section>
+
+</body>
+</html>
